@@ -272,6 +272,13 @@ const applySeo = (html, route, bodyHtml) => {
     nextHtml = replaceTag(nextHtml, /<meta name="keywords"\s+content="[^"]*">/, `<meta name="keywords" content="${escapeHtml(route.keywords)}">`);
   }
 
+  // The shell's <noscript> block is the homepage's own copy (H1, slabs, FAQ).
+  // Other routes already carry their server-rendered content in #root, so
+  // shipping it there gave every page a second, wrong H1.
+  if (route.path !== "/") {
+    nextHtml = nextHtml.replace(/\s*<noscript>\s*<main[\s\S]*?<\/noscript>/, "");
+  }
+
   const schemas = [];
 
   if (route.path === "/") {

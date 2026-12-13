@@ -65,6 +65,19 @@ const SLAB_LABEL: Record<TurnoverSlab, string> = {
   above5: "Above ₹5 crore",
 };
 
+// Worked example and cap table are computed by the same functions as the tool, so they can't drift from it.
+const EXAMPLE = { days: 15, tax: 100000 };
+const exampleFee = lateFee(EXAMPLE.days, false, "upto1.5");
+const exampleInterest = interest(EXAMPLE.tax, EXAMPLE.days);
+const CAP_ROWS: { name: string; nil: boolean; slab: TurnoverSlab }[] = [
+  { name: "Nil return, any turnover", nil: true, slab: "upto1.5" },
+  ...(Object.keys(CAPS) as TurnoverSlab[]).map((slab) => ({
+    name: `With tax, turnover ${SLAB_LABEL[slab].toLowerCase()}`,
+    nil: false,
+    slab,
+  })),
+];
+
 const LateFeeCalculator = () => {
   useEffect(() => {
     clearJsonLdScripts();
@@ -212,7 +225,7 @@ const LateFeeCalculator = () => {
         </section>
 
         <section className="space-y-3 text-sm leading-relaxed">
-          <h2 className="text-xl font-bold">GST late fee rates and caps</h2>
+          <h2 className="text-xl font-bold">GSTR-3B and GSTR-1 late fee: per day and maximum</h2>
           <div className="overflow-x-auto rounded-xl border border-border">
             <table className="w-full text-sm">
               <thead className="bg-primary-light/40">
@@ -247,6 +260,72 @@ const LateFeeCalculator = () => {
             <a href={SOURCES.act} target="_blank" rel="noopener noreferrer" className="underline">CGST Act, section 50</a>). For penalties beyond late fees, see the{" "}
             <Link to="/blog/gst-late-fee-penalty-guide/" className="underline">GST late fee and penalty guide</Link>.
           </p>
+
+          <h2 className="text-xl font-bold pt-4">How to use the calculator</h2>
+          <ol className="list-decimal pl-5 space-y-1">
+            <li>Pick the return and the month it covers. The due date fills in for monthly filers.</li>
+            <li>Change the due date if you file quarterly under QRMP or the government extended it.</li>
+            <li>Enter the date you filed, or the date you plan to.</li>
+            <li>Choose last year's turnover. It only changes the maximum, not the daily fee.</li>
+            <li>For a GSTR-3B with tax due, add the tax you paid in cash after the due date to get the interest.</li>
+          </ol>
+
+          <h2 className="text-xl font-bold pt-4">How is interest on late GST payment calculated?</h2>
+          <p>
+            Interest = tax paid late in cash × 18% × days late ÷ 365. It runs on the part you pay in cash, not on the part
+            you settle with input tax credit in the same return. Unlike the late fee, interest has no maximum, so it keeps
+            growing until you pay.
+          </p>
+
+          <h2 className="text-xl font-bold pt-4">
+            Example: GSTR-3B filed {EXAMPLE.days} days late with {inr(EXAMPLE.tax)} tax
+          </h2>
+          <p>
+            A shop with turnover under ₹1.5 crore files GSTR-3B {EXAMPLE.days} days late and pays {inr(EXAMPLE.tax)} in cash
+            on that day.
+          </p>
+          <ul className="list-disc pl-5 space-y-1">
+            <li>
+              Late fee: {EXAMPLE.days} × {inr(PER_DAY.normal)} = {inr(exampleFee.total)} ({inr(exampleFee.cgst)} CGST +{" "}
+              {inr(exampleFee.sgst)} SGST)
+            </li>
+            <li>
+              Interest: {inr(EXAMPLE.tax)} × 18% × {EXAMPLE.days} ÷ 365 = {inr(exampleInterest)}
+            </li>
+            <li>
+              Total extra cost: <strong>{inr(exampleFee.total + exampleInterest)}</strong>
+            </li>
+          </ul>
+
+          <h2 className="text-xl font-bold pt-4">When does the late fee stop growing?</h2>
+          <p>
+            The fee stops at the cap. These are the days it takes to get there, worked out from the rates above. Interest
+            carries on after that.
+          </p>
+          <div className="overflow-x-auto rounded-xl border border-border">
+            <table className="w-full text-sm">
+              <thead className="bg-primary-light/40">
+                <tr>
+                  <th className="text-left px-3 py-2">Return</th>
+                  <th className="text-left px-3 py-2">After 10 days</th>
+                  <th className="text-left px-3 py-2">After 30 days</th>
+                  <th className="text-left px-3 py-2">Cap reached on</th>
+                </tr>
+              </thead>
+              <tbody>
+                {CAP_ROWS.map(({ name, nil: isNil, slab: s }) => (
+                  <tr key={name} className="border-t border-border">
+                    <td className="px-3 py-2">{name}</td>
+                    <td className="px-3 py-2">{inr(lateFee(10, isNil, s).total)}</td>
+                    <td className="px-3 py-2">{inr(lateFee(30, isNil, s).total)}</td>
+                    <td className="px-3 py-2">
+                      Day {lateFee(1, isNil, s).capDay} ({inr(lateFee(1, isNil, s).cap)})
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
 
           <h2 className="text-xl font-bold pt-4">Questions</h2>
           {FAQ.map((f) => (
