@@ -189,7 +189,7 @@ const routes = [
   },
   {
     path: "/gst-late-fee-calculator",
-    title: "GST Late Fee Calculator for GSTR-3B and GSTR-1 (with Interest)",
+    title: "GST Late Fee Calculator for GSTR-3B & GSTR-1, with Interest",
     description:
       "Work out the GST late fee for a late GSTR-3B or GSTR-1: ₹50/day (₹20 for nil), capped by turnover, split into CGST and SGST, plus 18% interest on tax paid late.",
     keywords: "GST late fee calculator, GSTR-3B late fee, GSTR-1 late fee, GST interest calculator",
