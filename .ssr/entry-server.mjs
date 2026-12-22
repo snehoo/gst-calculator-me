@@ -1271,7 +1271,10 @@ var Index = () => {
           "Filing a return late? The",
           " ",
           /* @__PURE__ */ jsx10("a", { href: "/gst-late-fee-calculator/", className: "text-primary-dark underline", children: "late fee calculator for GSTR-3B and GSTR-1" }),
-          " works out the fee and interest."
+          " works out the daily fee, and the",
+          " ",
+          /* @__PURE__ */ jsx10("a", { href: "/gst-interest-calculator/", className: "text-primary-dark underline", children: "GST interest calculator" }),
+          " works out interest on tax paid late."
         ] })
       ] }),
       /* @__PURE__ */ jsxs7("div", { children: [
@@ -1949,7 +1952,7 @@ var POSTS = [
     category: "Compliance",
     readTime: "5 min",
     date: "2026-04-20",
-    updated: "2026-06-25",
+    updated: "2026-12-23",
     author: "GST Calculator Team",
     body: [
       { type: "lead", text: "In most transactions, the seller collects GST from the buyer and pays it to the government. However, the Reverse Charge Mechanism (RCM) turns this on its head. Specifically, under RCM the buyer is responsible for paying GST directly to the government \u2014 bypassing the supplier entirely. Furthermore, this rule catches many business owners off guard, creating unexpected tax liabilities." },
@@ -1994,7 +1997,7 @@ var POSTS = [
       { type: "h2", text: "Can You Claim ITC on RCM Payments?" },
       { type: "p", text: "Yes \u2014 with conditions. Specifically, ITC on RCM-paid GST is available in the same return period in which the RCM GST is paid. Moreover, this ITC is available only if the underlying purchase is for business purposes and not in the blocked credit list. Consequently, for many businesses the ITC immediately offsets the RCM liability, making the net impact zero. However, the compliance steps \u2014 self-invoice, GSTR-3B declaration, cash payment \u2014 must still be completed correctly." },
       { type: "p", text: 'For calculating the GST amount payable under RCM on any transaction, use our <a href="/">GST calculator</a>. Additionally, understanding which type of GST (CGST/SGST or IGST) applies to your RCM purchase requires knowing the place of supply \u2014 see our guide on <a href="/blog/cgst-sgst-igst-difference">CGST vs SGST vs IGST</a>. Furthermore, for how ITC works after RCM payment, read our full article on <a href="/blog/input-tax-credit-gst">Input Tax Credit under GST</a>.' },
-      { type: "p", text: 'Reverse charge tax is paid in cash, so paying it after the due date also brings interest. <a href="/gst-late-fee-calculator/">Work out the interest for the days you are late</a>.' },
+      { type: "p", text: 'Reverse charge tax is paid in cash, so paying it after the due date also brings interest. <a href="/gst-interest-calculator/">Work out the interest for the days you are late</a>.' },
       { type: "sourceLink", href: "https://www.gst.gov.in/", label: "GST Portal \u2014 reverse charge notifications" },
       { type: "sourceLink", href: "https://www.cbic.gov.in/", label: "CBIC \u2014 Section 9(3) and 9(4), CGST Act" },
       { type: "h2", text: "Reverse Charge Mechanism \u2014 Frequently Asked Questions" },
@@ -2510,7 +2513,7 @@ var POSTS = [
     category: "GST News & Updates",
     readTime: "14 min",
     date: "2025-10-01",
-    updated: "2026-07-20",
+    updated: "2026-12-23",
     author: "GST Calculator Team",
     body: [
       { type: "lead", text: "On September 22, 2025, India's indirect tax system entered its most significant overhaul since GST was first introduced in July 2017. The GST Council's 56th meeting approved sweeping reforms that replaced the 4-slab structure of 5%, 12%, 18%, and 28% with a cleaner 2-slab system of 5% and 18%, plus a new 40% slab for luxury and sin goods." },
@@ -2644,9 +2647,9 @@ var POSTS = [
       { type: "ul", items: [
         "For items that moved from 28% to 18%: your ITC on purchases continues normally \u2014 no reversal required",
         "For items now Nil-rated: reverse ITC on purchases used for those supplies in GSTR-3B Table 4B",
-        "Interest at 24% p.a. applies if excess ITC is detected without reversal"
+        "Interest at 18% p.a. applies if you use excess ITC and do not reverse it"
       ] },
-      { type: "warn", html: "<strong>\u26A0\uFE0F ITC Reversal Deadline:</strong> ITC-03 filing for Nil-rated stock reversal must be completed within 30 days of the rate change \u2014 <strong>by October 22, 2025</strong>. Missing this deadline attracts interest at 24% p.a. on the excess ITC retained." },
+      { type: "warn", html: "<strong>\u26A0\uFE0F ITC Reversal Deadline:</strong> ITC-03 filing for Nil-rated stock reversal must be completed within 30 days of the rate change \u2014 <strong>by October 22, 2025</strong>. Missing this deadline attracts interest at 18% p.a. on excess ITC you go on to use." },
       { type: "h2", text: "Sector-by-Sector Impact Summary" },
       { type: "table", headers: ["Sector", "Net Impact", "Key Change"], rows: [
         ["FMCG (food, personal care)", "\u2705 Positive", "Most products 12% \u2192 5% or 18% \u2192 5%"],
@@ -3338,7 +3341,7 @@ var POSTS = [
     category: "GST Basics",
     readTime: "9 min",
     date: "2025-10-05",
-    updated: "2026-06-25",
+    updated: "2026-12-23",
     author: "GST Calculator Team",
     body: [
       { type: "image", src: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&q=75&auto=format&fit=crop", alt: "Magnifying glass examining business documents for verification" },
@@ -3348,7 +3351,7 @@ var POSTS = [
         "The first 2 digits are the <strong>state code</strong>, digits 3-12 are the <strong>PAN</strong>, digit 14 is always <strong>'Z'</strong>, and digit 15 is a check code.",
         "The <strong>GST portal (gst.gov.in)</strong> is the only 100% authoritative source to verify a GSTIN's status, name, and registration type.",
         "A <strong>Composition scheme dealer cannot legally charge GST</strong> \u2014 if they do, that ITC cannot be claimed.",
-        "Claiming ITC on an invoice with a <strong>fake or cancelled GSTIN</strong> leads to ITC reversal plus 24% p.a. interest, even though the fraud was the supplier's.",
+        "Claiming ITC on an invoice with a <strong>fake or cancelled GSTIN</strong> leads to ITC reversal plus 18% p.a. interest on credit you have used, even though the fraud was the supplier's.",
         "A structurally fake GSTIN can often be spotted instantly \u2014 wrong character count, invalid state code, or digit 14 not being 'Z'."
       ] },
       { type: "p", text: "But here's what surprises many businesses: <strong>you should never trust a GSTIN you haven't verified.</strong> Fake GSTINs are used to generate fraudulent invoices for bogus ITC claims. If you buy from a supplier with a fake or cancelled GSTIN and claim ITC on that invoice, the ITC will be disallowed and you'll face a demand notice \u2014 even though you were the victim." },
@@ -3471,7 +3474,7 @@ var POSTS = [
       { type: "steps", items: [
         "The GSTIN won't appear in your <strong>GSTR-2B</strong> (because the supplier can't file returns with an invalid GSTIN)",
         "The department will notice the mismatch between your ITC claim and your GSTR-2B",
-        "You'll receive a <strong>GST notice</strong> demanding reversal of ITC plus 24% p.a. interest",
+        "You'll receive a <strong>GST notice</strong> demanding reversal of ITC plus 18% p.a. interest on credit you have used",
         "You may also face a Section 122 penalty"
       ] },
       { type: "p", text: "<strong>The loss is yours even though the fraud was the supplier's.</strong> This is why verification before transactions \u2014 not after \u2014 is the only safe approach." },
@@ -3526,7 +3529,7 @@ var POSTS = [
         { q: "What does the 14th digit of a GSTIN represent?", a: "It is always the letter 'Z' by default \u2014 any other character at this position indicates a fake or malformed GSTIN." },
         { q: "Where can I verify a GSTIN for free?", a: "On the official GST portal at gst.gov.in, under Search Taxpayer \u2192 Search by GSTIN/UIN. It is the only 100% authoritative source." },
         { q: "Can I claim ITC on an invoice from a Composition dealer charging GST?", a: "No. Composition scheme taxpayers cannot legally charge GST on their supplies, so ITC cannot be claimed even if GST appears on the invoice." },
-        { q: "What happens if I claim ITC on an invoice with a cancelled GSTIN?", a: "The ITC will be disallowed once the mismatch with your GSTR-2B is detected, and you will face a demand notice for reversal plus 24% per annum interest." }
+        { q: "What happens if I claim ITC on an invoice with a cancelled GSTIN?", a: "The ITC will be disallowed once the mismatch with your GSTR-2B is detected, and you will face a demand notice for reversal, plus 18% per annum interest on any of it you have used." }
       ] },
       { type: "cta", title: "Verify the GSTIN, then verify the GST", text: "After you confirm the supplier on gst.gov.in, use the calculator to double-check the tax on each invoice." }
     ]
@@ -4926,7 +4929,7 @@ var POSTS = [
     category: "GST Returns Filing",
     readTime: "8 min",
     date: "2025-05-05",
-    updated: "2026-06-25",
+    updated: "2026-12-23",
     author: "GST Calculator Team",
     body: [
       { type: "image", src: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=1200&q=75&auto=format&fit=crop", alt: "Calendar with important tax dates marked" },
@@ -4998,7 +5001,7 @@ var POSTS = [
       { type: "h2", text: "What Happens If You Miss a GST Return Due Date?" },
       { type: "image", src: "https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?w=1200&q=75&auto=format&fit=crop", alt: "Warning concept showing financial penalties" },
       { type: "p", text: "Missing a due date triggers a cascade of consequences:" },
-      { type: "ul", items: ["<strong>Late Fees:</strong> \u20B950/day (\u20B925 CGST + \u20B925 SGST) for returns with tax liability, \u20B920/day for nil returns, capped by turnover slab (\u20B92,000 to \u20B910,000 max)", "<strong>Interest on Late Tax Payment:</strong> 18% per annum on net tax liability (after ITC offset) from the due date to actual payment date, 24% per annum if excess ITC was claimed", "<strong>Blocked Next-Period Filing:</strong> GSTR-1 is blocked if previous GSTR-3B is pending, GSTR-3B is blocked if current period GSTR-1 is not filed", "<strong>E-Way Bill Generation Blocked:</strong> If returns are overdue for more than 2 consecutive tax periods, e-way bill generation can be restricted.", "<strong>GST Registration Suspension / Cancellation:</strong> Persistent non-filing can lead to show-cause notice, suspension, and eventual cancellation of GSTIN.", "<strong>The 3-Year Permanent Lock (From July 2025):</strong> <strong>This is new and irreversible.</strong> Returns for a period cannot be filed after 3 years from their original due date. No amnesty scheme can override this once the portal block is in effect."] },
+      { type: "ul", items: ["<strong>Late Fees:</strong> \u20B950/day (\u20B925 CGST + \u20B925 SGST) for returns with tax liability, \u20B920/day for nil returns, capped by turnover slab (\u20B92,000 to \u20B910,000 max)", "<strong>Interest on Late Tax Payment:</strong> 18% per annum on net tax liability (after ITC offset) from the due date to actual payment date, and the same 18% on excess ITC you claimed and used", "<strong>Blocked Next-Period Filing:</strong> GSTR-1 is blocked if previous GSTR-3B is pending, GSTR-3B is blocked if current period GSTR-1 is not filed", "<strong>E-Way Bill Generation Blocked:</strong> If returns are overdue for more than 2 consecutive tax periods, e-way bill generation can be restricted.", "<strong>GST Registration Suspension / Cancellation:</strong> Persistent non-filing can lead to show-cause notice, suspension, and eventual cancellation of GSTIN.", "<strong>The 3-Year Permanent Lock (From July 2025):</strong> <strong>This is new and irreversible.</strong> Returns for a period cannot be filed after 3 years from their original due date. No amnesty scheme can override this once the portal block is in effect."] },
       { type: "h2", text: "Never Miss a Due Date \u2014 Practical Tips" },
       { type: "steps", items: ["Set recurring calendar alerts for the 11th, 13th, 20th, 22nd/24th, and 25th of every month", "File nil returns \u2014 even with zero transactions, the filing obligation exists", "Reconcile weekly \u2014 don't wait until the last 2 days of the month to compile invoices", "Use accounting software (Tally, Zoho Books, ClearTax) for automated due date reminders", "Check gst.gov.in notices \u2014 CBIC occasionally extends due dates via notifications; keep your email updated on the portal"] },
       { type: "p", text: 'Use our <a href="https://gstcalculator.me">GST Calculator</a> to verify tax amounts before filing and avoid the most common source of GSTR-1 errors.' },
@@ -5326,14 +5329,14 @@ var POSTS = [
     category: "GST Compliance",
     readTime: "10 min",
     date: "2025-05-05",
-    updated: "2026-11-13",
+    updated: "2026-12-23",
     author: "GST Calculator Team",
     body: [
       { type: "image", src: "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=1200&q=75&auto=format&fit=crop", alt: "Urgent deadline concept with alarm clock and financial documents" },
       { type: "lead", text: "Missing a GST return due date used to feel like a manageable inconvenience \u2014 pay the late fee, file late, move on. From July 2025, that calculus has changed permanently." },
       { type: "tldr", items: [
         "Late fee is <strong>\u20B950/day</strong> (\u20B920/day for nil returns) for both GSTR-1 and GSTR-3B, capped by turnover slab from \u20B9500 to \u20B910,000.",
-        "GSTR-3B also attracts <strong>18% p.a. interest</strong> on unpaid tax (24% p.a. if excess ITC was wrongly availed).",
+        "GSTR-3B also attracts <strong>18% p.a. interest</strong> on unpaid tax, and the same rate on excess ITC you claimed and used.",
         "GSTR-9 late fee is higher at <strong>\u20B9200/day</strong>, capped at 0.25% of turnover.",
         "From <strong>July 2025</strong>, any GST return more than <strong>3 years past its due date</strong> is permanently blocked from filing \u2014 the underlying tax liability still survives.",
         "Persistent non-filing escalates through blocked e-way bills, show-cause notice, suspension, and eventual <strong>GSTIN cancellation</strong>."
@@ -5374,7 +5377,7 @@ var POSTS = [
       { type: "h3", text: "Interest on Unpaid Tax" },
       { type: "table", headers: ["Scenario", "Interest Rate"], rows: [
         ["Tax paid late (after due date)", "<strong>18% per annum</strong> on net tax due"],
-        ["Wrongly availed excess ITC", "<strong>24% per annum</strong> on excess ITC"]
+        ["Excess ITC wrongly claimed and used", "<strong>18% per annum</strong> on the credit used (it was 24% until the Finance Act 2022 lowered it, effective from July 2017)"]
       ] },
       { type: "p", text: "<strong>How interest is calculated:</strong>" },
       { type: "formula", title: "Interest Calculation", code: "Interest = (Net Tax Liability \xD7 18%) \xF7 365 \xD7 Number of Days Late" },
@@ -5453,7 +5456,7 @@ var POSTS = [
       { type: "h2", text: "GST Late Fees and Penalties \u2014 Frequently Asked Questions" },
       { type: "faq", items: [
         { q: "What is the late fee for GSTR-3B?", a: "\u20B950 per day (\u20B925 CGST + \u20B925 SGST) for returns with tax liability, or \u20B920 per day for nil returns, capped between \u20B9500 and \u20B910,000 depending on turnover." },
-        { q: "Does GSTR-3B attract interest as well as a late fee?", a: "Yes. In addition to the late fee, 18% per annum interest applies on unpaid tax from the due date to the payment date, or 24% per annum if excess ITC was wrongly availed." },
+        { q: "Does GSTR-3B attract interest as well as a late fee?", a: "Yes. In addition to the late fee, 18% per annum interest applies on unpaid tax from the due date to the payment date, and the same 18% applies to excess ITC you claimed and used." },
         { q: "Can I still file a GST return that is more than 3 years overdue?", a: "No. From July 2025, the GST portal permanently blocks filing of any return more than 3 years past its original due date." },
         { q: "What happens if I keep missing GST return deadlines?", a: "Persistent non-filing escalates from blocked e-way bill generation (after 2 consecutive missed periods) to a show-cause notice, GSTIN suspension, and eventual cancellation." },
         { q: "Is the late fee the same for GSTR-1 and GSTR-3B?", a: "Yes, the per-day rate and turnover-based caps are identical for both returns, but only GSTR-3B carries additional interest on unpaid tax." }
@@ -7555,49 +7558,299 @@ var LateFeeCalculator = () => {
 };
 var LateFeeCalculator_default = LateFeeCalculator;
 
+// src/pages/InterestCalculator.tsx
+import { useEffect as useEffect10, useState as useState7 } from "react";
+import { Link as Link8 } from "react-router-dom";
+
+// src/lib/gst-interest.ts
+var RATE = 0.18;
+var charge = (base, days) => Math.round(Math.max(0, base) * RATE * days / 365);
+var lateReturnInterest = (taxDue, itcUsed, inLedger, due, filed) => {
+  const cash = Math.max(0, taxDue - itcUsed);
+  const base = Math.max(0, cash - Math.max(0, inLedger));
+  const days = daysBetween(due, filed);
+  return { cash, base, days, interest: charge(base, days), withoutLedgerRule: charge(cash, days) };
+};
+var flatInterest = (amount, from, to) => {
+  const days = daysBetween(from, to);
+  return { base: Math.max(0, amount), days, interest: charge(amount, days) };
+};
+
+// src/pages/InterestCalculator.tsx
+import { Fragment as Fragment3, jsx as jsx17, jsxs as jsxs13 } from "react/jsx-runtime";
+var SRC = {
+  act: "https://www.vertarilegal.com/commentary/central-goods-and-services-tax-act/section-50/",
+  circular: "https://www.gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-192.pdf",
+  delhi: "https://taxguru.in/goods-and-service-tax/gst-interest-cannot-levied-tax-timely-deposited-electronic-cash-ledger-delhi-hc.html"
+};
+var TITLE2 = "GST Interest Calculator: Late Tax, Cash Ledger and Wrong ITC";
+var DESCRIPTION2 = "Work out GST interest under section 50 for a late GSTR-3B, tax you missed, or credit used by mistake. Leaves out cash already in your ledger on the due date.";
+var FAQ2 = [
+  {
+    question: "Do I pay GST interest on the full tax or only the cash part?",
+    answer: "For a return filed late, only on the part paid from your electronic cash ledger. The part you settle with input tax credit carries no interest. The exception is a return filed after the department has started proceedings for that period: then interest runs on the whole tax."
+  },
+  {
+    question: "I paid the challan on time but filed GSTR-3B late. Is there interest?",
+    answer: "Not on that money, if it reached your electronic cash ledger by the due date and stayed there until you filed. A proviso added to rule 88B(1) on 10 July 2024 says so. The late fee for the return still applies."
+  },
+  {
+    question: "Is the interest on wrong ITC 18% or 24%?",
+    answer: "It is 18%. The Act allows up to 24%, and 24% was the first notified rate, but the Finance Act 2022 changed it to 18% with effect from 1 July 2017. It applies only to credit you both claimed wrongly and used."
+  }
+];
+var inr2 = (n) => "\u20B9" + Math.round(n).toLocaleString("en-IN");
+var num = (s) => Number(s.replace(/[^0-9.]/g, "")) || 0;
+var iso = (d) => d.toISOString().slice(0, 10);
+var lastDueDate = () => {
+  const d = /* @__PURE__ */ new Date();
+  if (d.getUTCDate() <= 20) d.setUTCMonth(d.getUTCMonth() - 1, 20);
+  else d.setUTCDate(20);
+  return iso(d);
+};
+var CASES = [
+  { id: "late-return", label: "I filed GSTR-3B late", hint: "Interest on the cash part only" },
+  { id: "missed-tax", label: "I left tax out and paid it later", hint: "Interest on the full amount" },
+  { id: "wrong-itc", label: "I used credit I should not have", hint: "Interest from use to reversal" }
+];
+var EX = { tax: 2e5, itc: 12e4, ledger: 5e4, due: "2026-10-20", filed: "2026-11-19" };
+var ex = lateReturnInterest(EX.tax, EX.itc, EX.ledger, EX.due, EX.filed);
+var InterestCalculator = () => {
+  useEffect10(() => {
+    clearJsonLdScripts();
+    setPageSeo({ title: TITLE2, description: DESCRIPTION2, path: "/gst-interest-calculator" });
+    setWebApplicationSchema({ name: "GST Interest Calculator", description: DESCRIPTION2 });
+    setFAQPageSchema(FAQ2);
+  }, []);
+  const [kind, setKind] = useState7("late-return");
+  const [tax, setTax] = useState7("");
+  const [itc, setItc] = useState7("");
+  const [ledger, setLedger] = useState7("");
+  const [from, setFrom] = useState7(lastDueDate());
+  const [to, setTo] = useState7(iso(/* @__PURE__ */ new Date()));
+  const late = lateReturnInterest(num(tax), num(itc), num(ledger), from, to);
+  const flat = flatInterest(num(tax), from, to);
+  const r = kind === "late-return" ? late : flat;
+  const saved = late.withoutLedgerRule - late.interest;
+  const field = "w-full rounded-lg border border-border bg-background px-3 py-2 text-sm";
+  const label = "block text-xs font-semibold text-muted-foreground mb-1";
+  const fromLabel = { "late-return": "GSTR-3B due date", "missed-tax": "Date the tax was due", "wrong-itc": "Date the credit was used" }[kind];
+  const toLabel = { "late-return": "Date you filed", "missed-tax": "Date you paid it", "wrong-itc": "Date you reversed or paid it" }[kind];
+  return /* @__PURE__ */ jsxs13("div", { className: "min-h-screen bg-background", children: [
+    /* @__PURE__ */ jsx17(SiteHeader_default, { active: "home" }),
+    /* @__PURE__ */ jsxs13("main", { className: "max-w-3xl mx-auto px-6 sm:px-8 py-10", children: [
+      /* @__PURE__ */ jsx17("h1", { className: "text-3xl sm:text-4xl font-bold tracking-tight", children: "GST interest calculator" }),
+      /* @__PURE__ */ jsx17("p", { className: "mt-3 text-base leading-relaxed max-w-2xl", children: "Interest under GST is 18% a year, counted by the day. What changes is the amount it runs on. Pick what happened and the calculator uses the right amount." }),
+      /* @__PURE__ */ jsxs13("fieldset", { className: "mt-8 grid sm:grid-cols-3 gap-3", children: [
+        /* @__PURE__ */ jsx17("legend", { className: "sr-only", children: "What happened" }),
+        CASES.map((c) => /* @__PURE__ */ jsxs13(
+          "label",
+          {
+            className: `cursor-pointer rounded-xl border p-4 text-sm ${kind === c.id ? "border-primary bg-primary-light/40" : "border-border bg-card"}`,
+            children: [
+              /* @__PURE__ */ jsx17("input", { type: "radio", name: "gi-case", className: "sr-only", checked: kind === c.id, onChange: () => setKind(c.id) }),
+              /* @__PURE__ */ jsx17("span", { className: "block font-semibold", children: c.label }),
+              /* @__PURE__ */ jsx17("span", { className: "block text-muted-foreground mt-1", children: c.hint })
+            ]
+          },
+          c.id
+        ))
+      ] }),
+      /* @__PURE__ */ jsxs13("div", { className: "mt-5 grid sm:grid-cols-2 gap-4", children: [
+        /* @__PURE__ */ jsxs13("div", { children: [
+          /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "gi-tax", children: kind === "late-return" ? "Total tax for the month (\u20B9)" : kind === "missed-tax" ? "Tax left out (\u20B9)" : "Credit wrongly used (\u20B9)" }),
+          /* @__PURE__ */ jsx17("input", { id: "gi-tax", inputMode: "decimal", className: field, placeholder: "e.g. 200000", value: tax, onChange: (e) => setTax(e.target.value) })
+        ] }),
+        kind === "late-return" && /* @__PURE__ */ jsxs13(Fragment3, { children: [
+          /* @__PURE__ */ jsxs13("div", { children: [
+            /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "gi-itc", children: "Paid with input tax credit (\u20B9)" }),
+            /* @__PURE__ */ jsx17("input", { id: "gi-itc", inputMode: "decimal", className: field, placeholder: "0", value: itc, onChange: (e) => setItc(e.target.value) })
+          ] }),
+          /* @__PURE__ */ jsxs13("div", { className: "sm:col-span-2", children: [
+            /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "gi-ledger", children: "Already in your cash ledger on the due date, and left there (\u20B9)" }),
+            /* @__PURE__ */ jsx17("input", { id: "gi-ledger", inputMode: "decimal", className: field, placeholder: "0", value: ledger, onChange: (e) => setLedger(e.target.value) })
+          ] })
+        ] }),
+        /* @__PURE__ */ jsxs13("div", { children: [
+          /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "gi-from", children: fromLabel }),
+          /* @__PURE__ */ jsx17("input", { id: "gi-from", type: "date", className: field, value: from, onChange: (e) => setFrom(e.target.value) })
+        ] }),
+        /* @__PURE__ */ jsxs13("div", { children: [
+          /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "gi-to", children: toLabel }),
+          /* @__PURE__ */ jsx17("input", { id: "gi-to", type: "date", className: field, value: to, onChange: (e) => setTo(e.target.value) })
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxs13("div", { className: "mt-5 rounded-xl bg-primary-dark text-primary-foreground p-6", "aria-live": "polite", children: [
+        /* @__PURE__ */ jsx17("p", { className: "text-sm text-primary-mid", children: "Interest to pay" }),
+        /* @__PURE__ */ jsx17("p", { className: "text-3xl font-bold", children: inr2(r.interest) }),
+        /* @__PURE__ */ jsxs13("p", { className: "text-sm mt-1", children: [
+          inr2(r.base),
+          " \xD7 18% \xD7 ",
+          r.days,
+          " day",
+          r.days === 1 ? "" : "s",
+          " \xF7 365"
+        ] }),
+        kind === "late-return" && saved > 0 && /* @__PURE__ */ jsxs13("p", { className: "text-sm mt-2", children: [
+          "The cash already in your ledger saves you ",
+          inr2(saved),
+          "."
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxs13("article", { className: "mt-10 space-y-4 text-[15px] leading-relaxed", children: [
+        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold", children: "Which amount does the 18% run on?" }),
+        /* @__PURE__ */ jsx17("div", { className: "overflow-x-auto rounded-xl border border-border", children: /* @__PURE__ */ jsxs13("table", { className: "w-full text-sm", children: [
+          /* @__PURE__ */ jsx17("thead", { className: "bg-primary-light/40", children: /* @__PURE__ */ jsxs13("tr", { children: [
+            /* @__PURE__ */ jsx17("th", { className: "text-left px-3 py-2", children: "What happened" }),
+            /* @__PURE__ */ jsx17("th", { className: "text-left px-3 py-2", children: "Interest runs on" }),
+            /* @__PURE__ */ jsx17("th", { className: "text-left px-3 py-2", children: "Counted from" })
+          ] }) }),
+          /* @__PURE__ */ jsxs13("tbody", { children: [
+            /* @__PURE__ */ jsxs13("tr", { className: "border-t border-border", children: [
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Sales were in the return, but it was late" }),
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Cash part, minus cash in the ledger by the due date" }),
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Day after the due date" })
+            ] }),
+            /* @__PURE__ */ jsxs13("tr", { className: "border-t border-border", children: [
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Late return, filed after proceedings began" }),
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "The whole tax" }),
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Day after the due date" })
+            ] }),
+            /* @__PURE__ */ jsxs13("tr", { className: "border-t border-border", children: [
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Tax missed and paid in a later month" }),
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "The whole missed amount" }),
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Day after it was first due" })
+            ] }),
+            /* @__PURE__ */ jsxs13("tr", { className: "border-t border-border", children: [
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Wrong credit, claimed and used" }),
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "The credit used" }),
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "The date it was used" })
+            ] }),
+            /* @__PURE__ */ jsxs13("tr", { className: "border-t border-border", children: [
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Wrong credit, claimed but never used" }),
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Nothing" }),
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "No interest" })
+            ] })
+          ] })
+        ] }) }),
+        /* @__PURE__ */ jsxs13("p", { children: [
+          "The rules sit in section 50 of the CGST Act and rule 88B of the CGST Rules. You can read",
+          " ",
+          /* @__PURE__ */ jsx17("a", { className: "underline", href: SRC.act, target: "_blank", rel: "noopener noreferrer", children: "section 50 with its amendments and court cases" }),
+          "."
+        ] }),
+        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold pt-3", children: "Paid the challan on time, filed the return late?" }),
+        /* @__PURE__ */ jsx17("p", { children: "This is the case that gets overcharged. In December 2026 the Delhi High Court looked at a demand for \u20B972,19,331 of interest on returns from July 2017 to October 2018. The money had been sitting in the business's cash ledger before the returns were filed." }),
+        /* @__PURE__ */ jsxs13("p", { children: [
+          "The court held that no interest is due on cash that reached the ledger by the due date and stayed there until it was used. It also said the 2024 rule that spells this out covers earlier years too (",
+          /* @__PURE__ */ jsx17("a", { className: "underline", href: SRC.delhi, target: "_blank", rel: "noopener noreferrer", children: "Parmanand and Sons v. Union of India, 4 December 2026" }),
+          "). High Courts have differed on those earlier years, so if your demand is for a period before July 2024, show your CA the ruling."
+        ] }),
+        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold pt-3", children: "A worked example with all three numbers" }),
+        /* @__PURE__ */ jsxs13("p", { children: [
+          "Tax for September is ",
+          inr2(EX.tax),
+          ". Credit covers ",
+          inr2(EX.itc),
+          ", leaving ",
+          inr2(ex.cash),
+          " in cash. The owner put",
+          " ",
+          inr2(EX.ledger),
+          " in the cash ledger on 18 October, two days before the due date, and filed on 19 November with the rest."
+        ] }),
+        /* @__PURE__ */ jsxs13("ul", { className: "list-disc pl-5 space-y-1", children: [
+          /* @__PURE__ */ jsxs13("li", { children: [
+            "Interest on the full tax would be ",
+            inr2(flatInterest(EX.tax, EX.due, EX.filed).interest),
+            ". That is the wrong way."
+          ] }),
+          /* @__PURE__ */ jsxs13("li", { children: [
+            "On the cash part it would be ",
+            inr2(ex.withoutLedgerRule),
+            "."
+          ] }),
+          /* @__PURE__ */ jsxs13("li", { children: [
+            "With the ledger money left out, it is ",
+            /* @__PURE__ */ jsx17("strong", { children: inr2(ex.interest) }),
+            ": ",
+            inr2(ex.base),
+            " for ",
+            ex.days,
+            " days."
+          ] })
+        ] }),
+        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold pt-3", children: 'When is wrong ITC treated as "used"?' }),
+        /* @__PURE__ */ jsxs13("p", { children: [
+          "When your credit balance drops below the wrong amount. Say you claimed \u20B940,000 by mistake. If the total of your IGST, CGST and SGST credit never fell under \u20B940,000 before you reversed it, you never used it, and no interest is due. CBIC explains this for IGST credit in",
+          " ",
+          /* @__PURE__ */ jsx17("a", { className: "underline", href: SRC.circular, target: "_blank", rel: "noopener noreferrer", children: "Circular 192/04/2023" }),
+          "."
+        ] }),
+        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold pt-3", children: "Common questions" }),
+        FAQ2.map((f) => /* @__PURE__ */ jsxs13("div", { children: [
+          /* @__PURE__ */ jsx17("h3", { className: "font-semibold", children: f.question }),
+          /* @__PURE__ */ jsx17("p", { children: f.answer })
+        ] }, f.question)),
+        /* @__PURE__ */ jsxs13("p", { children: [
+          "A late GSTR-3B usually brings a daily fee as well. The",
+          " ",
+          /* @__PURE__ */ jsx17(Link8, { to: "/gst-late-fee-calculator/", className: "underline", children: "late fee calculator" }),
+          " covers that part, with the caps by turnover."
+        ] }),
+        /* @__PURE__ */ jsx17("p", { className: "text-sm text-muted-foreground", children: "This is an estimate, not tax advice. The government has set lower rates for some past periods, and the GST portal works out the final figure." })
+      ] })
+    ] }),
+    /* @__PURE__ */ jsx17(SiteFooter_default, {})
+  ] });
+};
+var InterestCalculator_default = InterestCalculator;
+
 // src/App.tsx
-import { jsx as jsx17, jsxs as jsxs13 } from "react/jsx-runtime";
+import { jsx as jsx18, jsxs as jsxs14 } from "react/jsx-runtime";
 function TrailingSlashRedirect() {
   const location = useLocation2();
   const { pathname, search, hash } = location;
   if (pathname !== "/" && !pathname.endsWith("/") && !/\.[a-zA-Z0-9]+$/.test(pathname)) {
-    return /* @__PURE__ */ jsx17(Navigate, { to: pathname + "/" + search + hash, replace: true });
+    return /* @__PURE__ */ jsx18(Navigate, { to: pathname + "/" + search + hash, replace: true });
   }
   return null;
 }
 var queryClient = new QueryClient();
-var AppRoutes = () => /* @__PURE__ */ jsxs13(Routes, { children: [
-  /* @__PURE__ */ jsx17(Route, { path: "/", element: /* @__PURE__ */ jsx17(Index_default, {}) }),
-  /* @__PURE__ */ jsx17(Route, { path: "/blog", element: /* @__PURE__ */ jsx17(Blog_default, {}) }),
-  /* @__PURE__ */ jsx17(Route, { path: "/blog/", element: /* @__PURE__ */ jsx17(Blog_default, {}) }),
-  /* @__PURE__ */ jsx17(Route, { path: "/blog/:slug", element: /* @__PURE__ */ jsx17(BlogPost_default, {}) }),
-  /* @__PURE__ */ jsx17(Route, { path: "/blog/:slug/", element: /* @__PURE__ */ jsx17(BlogPost_default, {}) }),
-  /* @__PURE__ */ jsx17(Route, { path: "/privacy", element: /* @__PURE__ */ jsx17(Privacy_default, {}) }),
-  /* @__PURE__ */ jsx17(Route, { path: "/privacy/", element: /* @__PURE__ */ jsx17(Privacy_default, {}) }),
-  /* @__PURE__ */ jsx17(Route, { path: "/gst-late-fee-calculator", element: /* @__PURE__ */ jsx17(LateFeeCalculator_default, {}) }),
-  /* @__PURE__ */ jsx17(Route, { path: "/gst-late-fee-calculator/", element: /* @__PURE__ */ jsx17(LateFeeCalculator_default, {}) }),
-  /* @__PURE__ */ jsx17(Route, { path: "*", element: /* @__PURE__ */ jsx17(NotFound_default, {}) })
+var AppRoutes = () => /* @__PURE__ */ jsxs14(Routes, { children: [
+  /* @__PURE__ */ jsx18(Route, { path: "/", element: /* @__PURE__ */ jsx18(Index_default, {}) }),
+  /* @__PURE__ */ jsx18(Route, { path: "/blog", element: /* @__PURE__ */ jsx18(Blog_default, {}) }),
+  /* @__PURE__ */ jsx18(Route, { path: "/blog/", element: /* @__PURE__ */ jsx18(Blog_default, {}) }),
+  /* @__PURE__ */ jsx18(Route, { path: "/blog/:slug", element: /* @__PURE__ */ jsx18(BlogPost_default, {}) }),
+  /* @__PURE__ */ jsx18(Route, { path: "/blog/:slug/", element: /* @__PURE__ */ jsx18(BlogPost_default, {}) }),
+  /* @__PURE__ */ jsx18(Route, { path: "/privacy", element: /* @__PURE__ */ jsx18(Privacy_default, {}) }),
+  /* @__PURE__ */ jsx18(Route, { path: "/privacy/", element: /* @__PURE__ */ jsx18(Privacy_default, {}) }),
+  /* @__PURE__ */ jsx18(Route, { path: "/gst-late-fee-calculator", element: /* @__PURE__ */ jsx18(LateFeeCalculator_default, {}) }),
+  /* @__PURE__ */ jsx18(Route, { path: "/gst-late-fee-calculator/", element: /* @__PURE__ */ jsx18(LateFeeCalculator_default, {}) }),
+  /* @__PURE__ */ jsx18(Route, { path: "/gst-interest-calculator", element: /* @__PURE__ */ jsx18(InterestCalculator_default, {}) }),
+  /* @__PURE__ */ jsx18(Route, { path: "/gst-interest-calculator/", element: /* @__PURE__ */ jsx18(InterestCalculator_default, {}) }),
+  /* @__PURE__ */ jsx18(Route, { path: "*", element: /* @__PURE__ */ jsx18(NotFound_default, {}) })
 ] });
-var App = ({ location } = {}) => /* @__PURE__ */ jsx17(QueryClientProvider, { client: queryClient, children: /* @__PURE__ */ jsxs13(TooltipProvider, { children: [
-  /* @__PURE__ */ jsx17(Toaster2, {}),
-  /* @__PURE__ */ jsx17(Toaster, {}),
+var App = ({ location } = {}) => /* @__PURE__ */ jsx18(QueryClientProvider, { client: queryClient, children: /* @__PURE__ */ jsxs14(TooltipProvider, { children: [
+  /* @__PURE__ */ jsx18(Toaster2, {}),
+  /* @__PURE__ */ jsx18(Toaster, {}),
   location ? (
     // SSR prerender — StaticRouter, no TrailingSlashRedirect needed
-    /* @__PURE__ */ jsx17(StaticRouter, { location, children: /* @__PURE__ */ jsx17(AppRoutes, {}) })
+    /* @__PURE__ */ jsx18(StaticRouter, { location, children: /* @__PURE__ */ jsx18(AppRoutes, {}) })
   ) : (
     // Client — BrowserRouter with trailing slash enforcer
-    /* @__PURE__ */ jsxs13(BrowserRouter, { children: [
-      /* @__PURE__ */ jsx17(TrailingSlashRedirect, {}),
-      /* @__PURE__ */ jsx17(AppRoutes, {})
+    /* @__PURE__ */ jsxs14(BrowserRouter, { children: [
+      /* @__PURE__ */ jsx18(TrailingSlashRedirect, {}),
+      /* @__PURE__ */ jsx18(AppRoutes, {})
     ] })
   )
 ] }) });
 var App_default = App;
 
 // src/entry-server.tsx
-import { jsx as jsx18 } from "react/jsx-runtime";
+import { jsx as jsx19 } from "react/jsx-runtime";
 var render = (url) => {
-  return renderToString(/* @__PURE__ */ jsx18(App_default, { location: url }));
+  return renderToString(/* @__PURE__ */ jsx19(App_default, { location: url }));
 };
 export {
   render

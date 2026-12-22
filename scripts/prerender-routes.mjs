@@ -195,6 +195,14 @@ const routes = [
     keywords: "GST late fee calculator, GSTR-3B late fee, GSTR-1 late fee, GST interest calculator",
     type: "website",
   },
+  {
+    path: "/gst-interest-calculator",
+    title: "GST Interest Calculator: Late Tax, Cash Ledger and Wrong ITC",
+    description:
+      "Work out GST interest under section 50 for a late GSTR-3B, tax you missed, or credit used by mistake. Leaves out cash already in your ledger on the due date.",
+    keywords: "GST interest calculator, section 50 interest, GST late payment interest, rule 88B",
+    type: "website",
+  },
   ...POSTS.map((post) => ({
     path: `/blog/${post.slug}`,
     title: `${post.title} | GST Calculator`,

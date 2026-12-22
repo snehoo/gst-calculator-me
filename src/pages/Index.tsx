@@ -187,7 +187,8 @@ const Index = () => {
             or the explainer on{" "}
             <a href="/blog/cgst-sgst-igst-difference/" className="text-primary-dark underline">CGST vs SGST vs IGST</a>.{" "}
             Filing a return late? The{" "}
-            <a href="/gst-late-fee-calculator/" className="text-primary-dark underline">late fee calculator for GSTR-3B and GSTR-1</a> works out the fee and interest.
+            <a href="/gst-late-fee-calculator/" className="text-primary-dark underline">late fee calculator for GSTR-3B and GSTR-1</a> works out the daily fee, and the{" "}
+            <a href="/gst-interest-calculator/" className="text-primary-dark underline">GST interest calculator</a> works out interest on tax paid late.
           </p>
         </div>
 

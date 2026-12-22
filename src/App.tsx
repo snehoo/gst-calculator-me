@@ -10,6 +10,7 @@ import Blog from "./pages/Blog.tsx";
 import BlogPost from "./pages/BlogPost.tsx";
 import Privacy from "./pages/Privacy.tsx";
 import LateFeeCalculator from "./pages/LateFeeCalculator.tsx";
+import InterestCalculator from "./pages/InterestCalculator.tsx";
 
 // ─────────────────────────────────────────────────────────────────
 // TrailingSlashRedirect
@@ -45,6 +46,8 @@ const AppRoutes = () => (
     <Route path="/privacy/" element={<Privacy />} />
     <Route path="/gst-late-fee-calculator" element={<LateFeeCalculator />} />
     <Route path="/gst-late-fee-calculator/" element={<LateFeeCalculator />} />
+    <Route path="/gst-interest-calculator" element={<InterestCalculator />} />
+    <Route path="/gst-interest-calculator/" element={<InterestCalculator />} />
     {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
     <Route path="*" element={<NotFound />} />
   </Routes>
