@@ -1946,6 +1946,75 @@ var POSTS = [
     ]
   },
   {
+    // unique: three-question "who pays" checker covering every landlord, tenant and property mix, with rupee amounts (rules checked 2026-12-24)
+    slug: "gst-on-rent-who-pays",
+    title: "GST on Rent: Who Pays It, the Landlord or the Tenant?",
+    description: "Answer three questions to see whether GST applies to your rent, how much it is and who pays it. Covers shops, offices, flats, staff housing, hostels and PGs.",
+    category: "Compliance",
+    readTime: "6 min",
+    date: "2026-12-24",
+    updated: "2026-12-24",
+    author: "GST Calculator Team",
+    body: [
+      { type: "lead", text: "Three things decide it: what the place is used for, whether the landlord is registered for GST, and whether the tenant is. Where GST applies, the rate is 18% of the rent." },
+      { type: "rentCheck" },
+      { type: "h2", text: "GST on Rent Chart for 2026" },
+      { type: "table", headers: ["Property", "Landlord", "Tenant", "GST"], rows: [
+        ["Shop, office, warehouse", "Registered", "Anyone", "18%, charged by the landlord"],
+        ["Shop, office, warehouse", "Not registered", "Registered, regular scheme", "18%, paid by the tenant"],
+        ["Shop, office, warehouse", "Not registered", "Composition scheme, or not registered", "None"],
+        ["Home to live in", "Anyone", "Not registered", "None"],
+        ["Home to live in", "Anyone", "Registered, including composition", "18%, paid by the tenant"],
+        ["Home to live in", "Anyone", "Registered sole owner, renting personally for their own home", "None"],
+        ["Home used for business", "Anyone", "Registered", "18%, paid by the tenant"],
+        ["Home used for business", "Registered", "Not registered", "18%, charged by the landlord"],
+        ["Home used for business", "Not registered", "Not registered", "None"]
+      ] },
+      { type: "p", text: '"Paid by the tenant" means <a href="/blog/reverse-charge-mechanism-gst">reverse charge</a>. The landlord gets the plain rent, and the tenant pays the 18% to the government.' },
+      { type: "h2", text: "GST on Commercial Rent" },
+      { type: "p", text: "A registered landlord adds 18% to the rent of a shop, office or warehouse. On \u20B980,000 a month the invoice is \u20B994,400: \u20B980,000 rent, \u20B97,200 CGST and \u20B97,200 SGST. The service code (SAC) is 997212." },
+      { type: "p", text: "With an unregistered landlord, a registered tenant on the regular scheme has had to pay the tax since 10 October 2024. On the same \u20B980,000, the landlord receives \u20B980,000 and the tenant pays \u20B914,400 to the government. There is no minimum, so it applies to a \u20B95,000 storeroom too." },
+      { type: "p", text: "Composition businesses were taken out of this rule from 16 January 2025." },
+      { type: "h2", text: "GST on House Rent" },
+      { type: "p", text: "If you rent a house or flat to live in and you are not registered for GST, there is no GST. The rent can be \u20B910,000 or \u20B93 lakh a month." },
+      { type: "p", text: "That changes when the tenant is registered. Since 18 July 2022 a registered tenant pays 18% on a home, even if the landlord is a retired person with one flat. Composition businesses catch people out here, because the exclusion they have for shops does not cover homes. A shop on the composition scheme that rents a flat for \u20B925,000 pays \u20B94,500 a month and cannot claim it back." },
+      { type: "h3", text: "You own a registered business and rent your own home" },
+      { type: "p", text: "A sole proprietor pays no GST on the home they live in, as long as they rent it in their own name and the rent is not a business expense. This has been written into the rules since 1 January 2023. It does not cover a flat rented for staff or stock." },
+      { type: "h2", text: "Flats Rented for Staff" },
+      { type: "p", text: "When a registered company rents a flat for an employee, the company pays 18%. A \u20B930,000 flat costs it \u20B95,400 a month more." },
+      { type: "p", text: "Claiming that back is less certain. A place used for work, such as a site office or a transit flat for staff on a job, is business use. A home given to an employee as a personal benefit may be blocked under Section 17(5). Ask your CA before the first claim and keep the reason on file." },
+      { type: "h2", text: "Hostels and PGs" },
+      { type: "p", text: "Hostels and paying guest rooms have had their own rule since 15 July 2024. A stay is exempt if it costs up to \u20B920,000 per person a month and lasts at least 90 days in a row. Both conditions must be met." },
+      { type: "h2", text: "When a Landlord Has to Register for GST" },
+      { type: "p", text: "The limit is \u20B920 lakh of turnover in a financial year, or \u20B910 lakh in Manipur, Mizoram, Nagaland and Tripura. \u20B920 lakh works out at about \u20B91.67 lakh a month." },
+      { type: "p", text: "Turnover means everything you earn across India under one PAN, and exempt home rent counts. A landlord with \u20B915 lakh from shops and \u20B98 lakh from flats has \u20B923 lakh, which is over the limit. The GST is then due only on the shop rent. Someone whose only income is exempt home rent does not have to register, whatever the amount." },
+      { type: "h2", text: "Deposits" },
+      { type: "p", text: "A refundable security deposit carries no GST. If the landlord later sets it against unpaid rent, that amount is treated as rent and taxed the same way." },
+      { type: "h2", text: "If You Are the Tenant Who Pays" },
+      { type: "steps", items: [
+        'Ask the landlord for a GSTIN. If they have one, <a href="/blog/gstin-format-verification-guide">check it on the GST portal</a> and keep a copy of the result.',
+        "If they are not registered, write a self-invoice for the rent within 30 days, and a payment voucher when you pay.",
+        "Report it in Table 3.1(d) of GSTR-3B. Composition businesses use Form CMP-08.",
+        "Pay in cash. Your input tax credit balance cannot be used.",
+        "If the place is used for your business and you are on the regular scheme, claim the credit in Table 4(A)(3)."
+      ] },
+      { type: "p", text: 'Missed a few months? The tax is still due with interest, and the <a href="/gst-interest-calculator/">interest calculator</a> gives the figure for each month.' },
+      { type: "sourceLink", href: "https://www.taxmann.com/post/blog/gst-on-rent", label: "Taxmann \u2014 GST on rent, with the notification entries" },
+      { type: "sourceLink", href: "https://gst.taxbykk.com/gst-library/centre-gst-law/cgst-notifications-rate/05-2022/", label: "Notification 05/2022-Central Tax (Rate) \u2014 homes rented to registered tenants" },
+      { type: "sourceLink", href: "https://gst.taxbykk.com/gst-library/centre-gst-law/cgst-notifications-rate/09-2024/", label: "Notification 09/2024-Central Tax (Rate) \u2014 shops and offices with unregistered landlords" },
+      { type: "sourceLink", href: "https://gst.taxbykk.com/gst-library/centre-gst-law/cgst-notifications-rate/07-2025/", label: "Notification 07/2025-Central Tax (Rate) \u2014 composition tenants excluded" },
+      { type: "sourceLink", href: "https://gst.taxbykk.com/gst-library/centre-gst-law/cgst-notifications-rate/04-2024/", label: "Notification 04/2024-Central Tax (Rate) \u2014 hostels and long stays" },
+      { type: "h2", text: "Questions About GST on Rent" },
+      { type: "faq", items: [
+        { q: "Is there GST on house rent for a salaried person?", a: "No. A home rented to live in is exempt when the tenant is not registered for GST, whatever the rent." },
+        { q: "My landlord is not registered. Do I still pay GST on shop rent?", a: "Yes, if you are registered under the regular scheme. You pay 18% to the government yourself. Tenants on the composition scheme, or with no registration, do not." },
+        { q: "Can I claim back the GST on my office rent?", a: "Usually yes, if you are on the regular scheme and use the office for business that is taxable. If you paid it yourself, pay in cash first and then claim it." },
+        { q: "Did the GST on rent change in November 2026?", a: "No. The changes from 1 November 2026 left renting of property alone. The last change was in January 2025, for composition tenants." }
+      ] },
+      { type: "cta", title: "Need the CGST and SGST split?", text: "Enter the rent and choose 18%." }
+    ]
+  },
+  {
     // unique: two-question reverse charge check + dated change table (checked 2026-12-24 against notifications 07/2019, 06/2024, 09/2024, 07/2025 and 04/2026-CT(Rate))
     slug: "reverse-charge-mechanism-gst",
     title: "Reverse Charge Mechanism Under GST \u2014 Complete Guide",
@@ -1994,7 +2063,7 @@ var POSTS = [
       { type: "p", text: "A few farm goods are on the goods list too, such as raw cotton, tobacco leaves and unshelled cashew nuts bought from a farmer." },
       { type: "h2", text: "Buying From an Unregistered Supplier" },
       { type: "p", text: "Many guides still say every purchase from an unregistered supplier attracts reverse charge. That was the rule for a few months in 2017, and it was then suspended. Section 9(4) of the CGST Act now applies only to notified buyers. Those are real estate promoters who fall short of the minimum share they must buy from registered suppliers (Notification 07/2019)." },
-      { type: "p", text: "Scrap and commercial rent also depend on the seller being unregistered, but they are there because they are named on the list." },
+      { type: "p", text: 'Scrap and commercial rent also depend on the seller being unregistered, but they are there because they are named on the list. For rent, the <a href="/blog/gst-on-rent-who-pays">rent checker</a> shows who pays in each case.' },
       { type: "h2", text: "Software and Services From Abroad" },
       { type: "p", text: "If your business buys a service from a supplier outside India, you pay IGST on it under reverse charge. Check the invoice before you pay anything extra. If it comes from the supplier's Indian company, with a GSTIN and GST on it, the tax has already been charged and reverse charge does not apply." },
       { type: "h2", text: "How to Pay It" },
@@ -5091,7 +5160,7 @@ var POSTS = [
       { type: "ul", items: ["Company PAN card", "Certificate of Incorporation from MCA", "Memorandum & Articles of Association", "PAN and Aadhaar of all directors", "Board resolution authorising the GST registration", "Proof of registered office address", "Bank account details"] },
       { type: "h3", text: "For All Applicants \u2014 Business Address Proof" },
       { type: "p", text: "<strong>If you own the premises:</strong> Latest electricity, water, or municipal tax bill" },
-      { type: "p", text: "<strong>If you rent/lease:</strong> Rent/lease agreement + landlord's latest utility bill" },
+      { type: "p", text: `<strong>If you rent/lease:</strong> Rent/lease agreement + landlord's latest utility bill. Once you are registered, you may have to pay <a href="/blog/gst-on-rent-who-pays">GST on that rent</a> yourself.` },
       { type: "p", text: "<strong>If working from home:</strong> Aadhaar/voter ID of owner + self-declaration" },
       { type: "highlight", html: "<strong>Important:</strong> Documents must be uploaded in JPG/PDF format. File sizes: photographs max 100KB, documents max 1MB each." },
       { type: "h2", text: "How Do You Register for GST Online, Step by Step?" },
@@ -5480,7 +5549,7 @@ var POSTS = [
     category: "Sector-Specific GST",
     readTime: "11 min",
     date: "2025-05-05",
-    updated: "2026-06-25",
+    updated: "2026-12-24",
     author: "GST Calculator Team",
     body: [
       { type: "image", src: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&q=75&auto=format&fit=crop", alt: "Modern residential apartment buildings under construction" },
@@ -5537,7 +5606,7 @@ Note: Unlike the pre-2019 system, you don't separately deduct land value. The ra
       { type: "image", src: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=75&auto=format&fit=crop", alt: "Real estate agent showing property documents to buyer" },
       { type: "h2", text: "GST on Rental Income" },
       { type: "h3", text: "Residential Property Rented to Individuals" },
-      { type: "p", text: "<strong>Completely exempt from GST</strong> \u2014 no GST applies, regardless of the rent amount or whether the landlord is GST-registered." },
+      { type: "p", text: '<strong>Completely exempt from GST</strong> \u2014 no GST applies, regardless of the rent amount or whether the landlord is GST-registered, as long as the tenant is not registered. See <a href="/blog/gst-on-rent-who-pays">who pays GST on rent</a> for every other case.' },
       { type: "h3", text: "Commercial Property Rented to Businesses" },
       { type: "p", text: "If the landlord is GST-registered and rents out commercial premises (shops, offices, warehouses):" },
       { type: "ul", items: ["<strong>GST Rate:</strong> 18%", "<strong>Who charges GST:</strong> The landlord, on the rent invoice", "<strong>ITC:</strong> The business tenant can claim ITC on this GST paid as rent"] },
@@ -6712,11 +6781,141 @@ var Blog_default = Blog;
 import { useEffect as useEffect7 } from "react";
 import { Link as Link5, useParams } from "react-router-dom";
 import { ArrowLeft as ArrowLeft2, Home } from "lucide-react";
+
+// src/components/RentGstChecker.tsx
+import { useState as useState6 } from "react";
+
+// src/lib/gst-rent.ts
+var RENT_RATE = 0.18;
+var CREDIT_LANDLORD = {
+  regular: "Ask for a tax invoice with your GSTIN on it. You can usually claim the GST back if the place is used for your business.",
+  composition: "It is a cost to you, because composition businesses cannot claim input tax credit.",
+  unregistered: "It is a cost to the tenant, who has no GST registration to claim it back with.",
+  "own-home": "It is a cost to the tenant."
+};
+var gstOnRent = (place, landlordRegistered, tenant, rent) => {
+  const amount = Math.max(0, rent);
+  const gst = Math.round(amount * RENT_RATE);
+  const none = (why, next) => ({ payer: "none", gst: 0, toLandlord: amount, toGovernment: 0, why, next });
+  const byLandlord = (why) => ({ payer: "landlord", gst, toLandlord: amount + gst, toGovernment: 0, why, next: CREDIT_LANDLORD[tenant] });
+  const byTenant = (why, next) => ({ payer: "tenant", gst, toLandlord: amount, toGovernment: gst, why, next });
+  if (place === "commercial") {
+    if (landlordRegistered) return byLandlord("A registered landlord adds GST to the rent of a shop, office or warehouse, whoever the tenant is.");
+    if (tenant === "regular")
+      return byTenant(
+        "The landlord is not registered and you are, so the tax moves to you. This has applied since 10 October 2024.",
+        "Report it in Table 3.1(d) of GSTR-3B and pay it in cash. You can usually claim it back if the place is used for your business."
+      );
+    if (tenant === "composition")
+      return none("Composition businesses were taken out of this rule from 16 January 2025.", "Keep something on file that shows the landlord is not registered.");
+    return none("Neither side is registered, so nobody charges or pays GST.", "Check again if either of you registers for GST.");
+  }
+  if (tenant === "own-home" && place === "home")
+    return none(
+      "You are renting in your own name, for your own home, and the business does not pay the rent.",
+      "Keep the agreement in your own name and pay the rent from your personal account."
+    );
+  if (tenant === "composition")
+    return byTenant(
+      "The tenant of a house or flat pays the GST once they are registered. Composition businesses are not excluded here, as they are for shops.",
+      "Report it in Form CMP-08 and pay it in cash. You cannot claim it back."
+    );
+  if (tenant === "regular" || tenant === "own-home")
+    return byTenant(
+      "The tenant of a house or flat pays the GST once they are registered. It makes no difference whether the landlord is.",
+      place === "home" ? "Report it in Table 3.1(d) of GSTR-3B and pay it in cash. Whether you can claim it back depends on why the person lives there." : "Report it in Table 3.1(d) of GSTR-3B and pay it in cash. You can usually claim it back if the place is used for your business."
+    );
+  if (place === "home") return none("A home rented to live in is exempt when the tenant is not registered, however high the rent.", "There is nothing to pay or report on the tenant's side.");
+  if (landlordRegistered) return byLandlord("The exemption is only for homes people live in. Used as an office or store, the flat is taxed like other business premises.");
+  return none("The rent is not exempt, but neither side is registered, so nobody charges GST.", "Check again if either of you registers for GST.");
+};
+
+// src/components/RentGstChecker.tsx
 import { Fragment as Fragment2, jsx as jsx14, jsxs as jsxs10 } from "react/jsx-runtime";
+var inr = (n) => "\u20B9" + Math.round(n).toLocaleString("en-IN");
+var num = (s) => Number(s.replace(/[^0-9.]/g, "")) || 0;
+var PLACES = [
+  { id: "commercial", label: "Shop, office or warehouse" },
+  { id: "home", label: "House or flat to live in" },
+  { id: "home-business", label: "House or flat used for business" }
+];
+var TENANTS = [
+  { id: "unregistered", label: "Not registered for GST" },
+  { id: "regular", label: "Registered, regular scheme" },
+  { id: "composition", label: "Registered, composition scheme" },
+  { id: "own-home", label: "Registered owner renting their own home, in their own name" }
+];
+var HEAD = { none: "No GST on this rent", landlord: "The landlord charges it", tenant: "The tenant pays it to the government" };
+var RentGstChecker = () => {
+  const [place, setPlace] = useState6("commercial");
+  const [landlord, setLandlord] = useState6(false);
+  const [tenant, setTenant] = useState6("regular");
+  const [rent, setRent] = useState6("50000");
+  const r = gstOnRent(place, landlord, tenant, num(rent));
+  const pickPlace = (p) => {
+    setPlace(p);
+    if (p !== "home" && tenant === "own-home") setTenant("regular");
+  };
+  const group = "border-0 p-0 m-0 min-w-0";
+  const legend = "text-sm font-semibold text-foreground mb-2";
+  const option = (on) => `cursor-pointer rounded-lg border px-3 py-2.5 text-sm focus-within:ring-2 focus-within:ring-primary ${on ? "border-primary bg-primary-light/40 font-semibold" : "border-border bg-background"}`;
+  return /* @__PURE__ */ jsxs10("div", { id: "checker", className: "bg-card border border-border rounded-xl p-4 sm:p-5 space-y-5", children: [
+    /* @__PURE__ */ jsxs10("fieldset", { className: group, children: [
+      /* @__PURE__ */ jsx14("legend", { className: legend, children: "1. What is being rented?" }),
+      /* @__PURE__ */ jsx14("div", { className: "grid sm:grid-cols-3 gap-2", children: PLACES.map((p) => /* @__PURE__ */ jsxs10("label", { className: option(place === p.id), children: [
+        /* @__PURE__ */ jsx14("input", { type: "radio", name: "rent-place", className: "sr-only", checked: place === p.id, onChange: () => pickPlace(p.id) }),
+        p.label
+      ] }, p.id)) })
+    ] }),
+    /* @__PURE__ */ jsxs10("fieldset", { className: group, children: [
+      /* @__PURE__ */ jsx14("legend", { className: legend, children: "2. Is the landlord registered for GST?" }),
+      /* @__PURE__ */ jsx14("div", { className: "grid grid-cols-2 gap-2", children: [true, false].map((v) => /* @__PURE__ */ jsxs10("label", { className: option(landlord === v), children: [
+        /* @__PURE__ */ jsx14("input", { type: "radio", name: "rent-landlord", className: "sr-only", checked: landlord === v, onChange: () => setLandlord(v) }),
+        v ? "Yes" : "No"
+      ] }, String(v))) })
+    ] }),
+    /* @__PURE__ */ jsxs10("fieldset", { className: group, children: [
+      /* @__PURE__ */ jsx14("legend", { className: legend, children: "3. Who is the tenant?" }),
+      /* @__PURE__ */ jsx14("div", { className: "grid sm:grid-cols-2 gap-2", children: TENANTS.filter((t) => t.id !== "own-home" || place === "home").map((t) => /* @__PURE__ */ jsxs10("label", { className: option(tenant === t.id), children: [
+        /* @__PURE__ */ jsx14("input", { type: "radio", name: "rent-tenant", className: "sr-only", checked: tenant === t.id, onChange: () => setTenant(t.id) }),
+        t.label
+      ] }, t.id)) })
+    ] }),
+    /* @__PURE__ */ jsxs10("div", { children: [
+      /* @__PURE__ */ jsx14("label", { htmlFor: "rent-amount", className: `block ${legend}`, children: "Monthly rent before GST (\u20B9)" }),
+      /* @__PURE__ */ jsx14("input", { id: "rent-amount", inputMode: "decimal", className: "w-full sm:w-60 rounded-lg border border-border bg-background px-3 py-2 text-base", value: rent, onChange: (e) => setRent(e.target.value) })
+    ] }),
+    /* @__PURE__ */ jsxs10("div", { className: "rounded-xl bg-primary-dark text-primary-foreground p-5", "aria-live": "polite", children: [
+      /* @__PURE__ */ jsx14("p", { className: "text-xl font-bold", children: HEAD[r.payer] }),
+      r.payer !== "none" && /* @__PURE__ */ jsxs10("p", { className: "text-sm mt-1", children: [
+        "18% of ",
+        inr(num(rent)),
+        " is ",
+        inr(r.gst),
+        " a month."
+      ] }),
+      /* @__PURE__ */ jsxs10("p", { className: "text-sm mt-1", children: [
+        "The tenant pays the landlord ",
+        inr(r.toLandlord),
+        r.toGovernment > 0 && /* @__PURE__ */ jsxs10(Fragment2, { children: [
+          " and the government ",
+          inr(r.toGovernment)
+        ] }),
+        "."
+      ] }),
+      /* @__PURE__ */ jsx14("p", { className: "text-sm mt-3", children: r.why }),
+      /* @__PURE__ */ jsx14("p", { className: "text-sm mt-2", children: r.next })
+    ] })
+  ] });
+};
+var RentGstChecker_default = RentGstChecker;
+
+// src/pages/BlogPost.tsx
+import { Fragment as Fragment3, jsx as jsx15, jsxs as jsxs11 } from "react/jsx-runtime";
 var renderBlock = (b, i) => {
   switch (b.type) {
     case "lead":
-      return /* @__PURE__ */ jsx14(
+      return /* @__PURE__ */ jsx15(
         "p",
         {
           className: "text-base sm:text-lg text-primary-dark italic border-l-[3px] border-primary-mid bg-primary-light/40 rounded-r-lg px-4 py-3 leading-relaxed",
@@ -6725,7 +6924,7 @@ var renderBlock = (b, i) => {
         i
       );
     case "p":
-      return /* @__PURE__ */ jsx14(
+      return /* @__PURE__ */ jsx15(
         "p",
         {
           className: "text-[15px] text-foreground leading-relaxed [&_a]:text-primary-dark [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:text-primary-mid",
@@ -6734,7 +6933,7 @@ var renderBlock = (b, i) => {
         i
       );
     case "h2":
-      return /* @__PURE__ */ jsx14(
+      return /* @__PURE__ */ jsx15(
         "h2",
         {
           className: "text-xl sm:text-2xl font-bold text-foreground mt-8 pt-4 border-t border-border",
@@ -6743,50 +6942,50 @@ var renderBlock = (b, i) => {
         i
       );
     case "h3":
-      return /* @__PURE__ */ jsx14("h3", { className: "text-base sm:text-lg font-bold text-primary-dark mt-5", children: b.text }, i);
+      return /* @__PURE__ */ jsx15("h3", { className: "text-base sm:text-lg font-bold text-primary-dark mt-5", children: b.text }, i);
     case "stat":
-      return /* @__PURE__ */ jsxs10(
+      return /* @__PURE__ */ jsxs11(
         "div",
         {
           className: "bg-card border-l-4 border-primary-mid rounded-r-xl px-5 py-4 shadow-sm",
           children: [
-            /* @__PURE__ */ jsx14("div", { className: "text-3xl font-bold text-primary-dark font-serif", children: b.num }),
-            /* @__PURE__ */ jsx14("div", { className: "text-xs text-muted-foreground mt-1", children: b.label })
+            /* @__PURE__ */ jsx15("div", { className: "text-3xl font-bold text-primary-dark font-serif", children: b.num }),
+            /* @__PURE__ */ jsx15("div", { className: "text-xs text-muted-foreground mt-1", children: b.label })
           ]
         },
         i
       );
     case "statGrid":
-      return /* @__PURE__ */ jsx14("div", { className: "grid grid-cols-2 gap-3", children: b.items.map((it, j) => /* @__PURE__ */ jsxs10(
+      return /* @__PURE__ */ jsx15("div", { className: "grid grid-cols-2 gap-3", children: b.items.map((it, j) => /* @__PURE__ */ jsxs11(
         "div",
         {
           className: "bg-card border border-border rounded-xl p-4 text-center",
           children: [
-            /* @__PURE__ */ jsx14("div", { className: "text-lg font-bold text-primary-dark", children: it.n }),
-            /* @__PURE__ */ jsx14("div", { className: "text-[11px] text-muted-foreground uppercase tracking-wider mt-1 leading-snug", children: it.l })
+            /* @__PURE__ */ jsx15("div", { className: "text-lg font-bold text-primary-dark", children: it.n }),
+            /* @__PURE__ */ jsx15("div", { className: "text-[11px] text-muted-foreground uppercase tracking-wider mt-1 leading-snug", children: it.l })
           ]
         },
         j
       )) }, i);
     case "slabGrid":
-      return /* @__PURE__ */ jsx14("div", { className: "grid grid-cols-2 sm:grid-cols-3 gap-2.5", children: b.items.map((it, j) => /* @__PURE__ */ jsxs10(
+      return /* @__PURE__ */ jsx15("div", { className: "grid grid-cols-2 sm:grid-cols-3 gap-2.5", children: b.items.map((it, j) => /* @__PURE__ */ jsxs11(
         "div",
         {
           className: "bg-card border border-border rounded-lg p-3 text-center",
           children: [
-            /* @__PURE__ */ jsx14("div", { className: "text-xl font-bold text-primary-dark", children: it.r }),
-            /* @__PURE__ */ jsx14("div", { className: "text-[10px] text-muted-foreground uppercase tracking-wide mt-1 leading-snug", children: it.l })
+            /* @__PURE__ */ jsx15("div", { className: "text-xl font-bold text-primary-dark", children: it.r }),
+            /* @__PURE__ */ jsx15("div", { className: "text-[10px] text-muted-foreground uppercase tracking-wide mt-1 leading-snug", children: it.l })
           ]
         },
         j
       )) }, i);
     case "formula":
-      return /* @__PURE__ */ jsxs10("div", { className: "bg-card border border-border rounded-xl p-5", children: [
-        /* @__PURE__ */ jsx14("div", { className: "text-sm font-bold text-foreground mb-2", children: b.title }),
-        /* @__PURE__ */ jsx14("pre", { className: "text-[13px] text-muted-foreground bg-primary-light/40 rounded-md p-3 whitespace-pre-wrap font-mono leading-relaxed", children: b.code })
+      return /* @__PURE__ */ jsxs11("div", { className: "bg-card border border-border rounded-xl p-5", children: [
+        /* @__PURE__ */ jsx15("div", { className: "text-sm font-bold text-foreground mb-2", children: b.title }),
+        /* @__PURE__ */ jsx15("pre", { className: "text-[13px] text-muted-foreground bg-primary-light/40 rounded-md p-3 whitespace-pre-wrap font-mono leading-relaxed", children: b.code })
       ] }, i);
     case "highlight":
-      return /* @__PURE__ */ jsx14(
+      return /* @__PURE__ */ jsx15(
         "div",
         {
           className: "bg-primary-light/60 border-l-[3px] border-primary-mid rounded-r-lg px-5 py-4 text-sm text-primary-dark leading-relaxed",
@@ -6795,7 +6994,7 @@ var renderBlock = (b, i) => {
         i
       );
     case "warn":
-      return /* @__PURE__ */ jsx14(
+      return /* @__PURE__ */ jsx15(
         "div",
         {
           className: "bg-yellow-50 border-l-[3px] border-yellow-500 rounded-r-lg px-5 py-4 text-sm text-yellow-900 leading-relaxed",
@@ -6804,13 +7003,13 @@ var renderBlock = (b, i) => {
         i
       );
     case "checklist":
-      return /* @__PURE__ */ jsx14("div", { className: "flex flex-col gap-2.5", children: b.items.map((it, j) => /* @__PURE__ */ jsxs10(
+      return /* @__PURE__ */ jsx15("div", { className: "flex flex-col gap-2.5", children: b.items.map((it, j) => /* @__PURE__ */ jsxs11(
         "div",
         {
           className: "flex gap-3 items-start bg-card border border-border rounded-xl px-4 py-3",
           children: [
-            /* @__PURE__ */ jsx14("span", { className: "text-primary-dark font-bold text-sm flex-shrink-0 mt-0.5 min-w-[1rem]", children: it.mark ?? "\u2022" }),
-            /* @__PURE__ */ jsx14(
+            /* @__PURE__ */ jsx15("span", { className: "text-primary-dark font-bold text-sm flex-shrink-0 mt-0.5 min-w-[1rem]", children: it.mark ?? "\u2022" }),
+            /* @__PURE__ */ jsx15(
               "p",
               {
                 className: "text-[15px] text-foreground leading-relaxed flex-1 [&_a]:text-primary-dark [&_a]:underline",
@@ -6822,24 +7021,24 @@ var renderBlock = (b, i) => {
         j
       )) }, i);
     case "invoiceFields":
-      return /* @__PURE__ */ jsx14("div", { className: "flex flex-col", children: b.items.map((it, j) => /* @__PURE__ */ jsxs10(
+      return /* @__PURE__ */ jsx15("div", { className: "flex flex-col", children: b.items.map((it, j) => /* @__PURE__ */ jsxs11(
         "div",
         {
           className: "flex gap-3 items-start py-3 border-b border-border last:border-b-0",
           children: [
-            /* @__PURE__ */ jsx14("div", { className: "bg-primary-dark text-primary-foreground text-[11px] font-bold w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5", children: j + 1 }),
-            /* @__PURE__ */ jsxs10("div", { className: "flex-1", children: [
-              /* @__PURE__ */ jsx14("div", { className: "text-sm font-bold text-foreground mb-1", children: it.title }),
-              /* @__PURE__ */ jsx14("p", { className: "text-[14px] text-muted-foreground leading-relaxed", children: it.text })
+            /* @__PURE__ */ jsx15("div", { className: "bg-primary-dark text-primary-foreground text-[11px] font-bold w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5", children: j + 1 }),
+            /* @__PURE__ */ jsxs11("div", { className: "flex-1", children: [
+              /* @__PURE__ */ jsx15("div", { className: "text-sm font-bold text-foreground mb-1", children: it.title }),
+              /* @__PURE__ */ jsx15("p", { className: "text-[14px] text-muted-foreground leading-relaxed", children: it.text })
             ] })
           ]
         },
         j
       )) }, i);
     case "example":
-      return /* @__PURE__ */ jsxs10("div", { className: "bg-card border border-border rounded-xl p-5", children: [
-        /* @__PURE__ */ jsx14("div", { className: "text-[11px] font-bold text-primary-dark uppercase tracking-wider mb-2", children: b.title }),
-        /* @__PURE__ */ jsx14("div", { className: "space-y-1.5", children: b.lines.map((l, j) => /* @__PURE__ */ jsx14(
+      return /* @__PURE__ */ jsxs11("div", { className: "bg-card border border-border rounded-xl p-5", children: [
+        /* @__PURE__ */ jsx15("div", { className: "text-[11px] font-bold text-primary-dark uppercase tracking-wider mb-2", children: b.title }),
+        /* @__PURE__ */ jsx15("div", { className: "space-y-1.5", children: b.lines.map((l, j) => /* @__PURE__ */ jsx15(
           "p",
           {
             className: "text-sm text-foreground leading-relaxed",
@@ -6849,7 +7048,7 @@ var renderBlock = (b, i) => {
         )) })
       ] }, i);
     case "quote":
-      return /* @__PURE__ */ jsx14(
+      return /* @__PURE__ */ jsx15(
         "blockquote",
         {
           className: "border-l-[3px] border-primary-mid pl-4 py-2 italic text-primary-dark bg-primary-light/30 rounded-r-md",
@@ -6858,19 +7057,19 @@ var renderBlock = (b, i) => {
         i
       );
     case "steps":
-      return /* @__PURE__ */ jsx14("div", { className: "space-y-3", children: b.items.map((s, j) => /* @__PURE__ */ jsxs10("div", { className: "flex gap-3 items-start", children: [
-        /* @__PURE__ */ jsx14("div", { className: "bg-primary-dark text-primary-foreground text-xs font-bold w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5", children: j + 1 }),
-        /* @__PURE__ */ jsx14("p", { className: "text-[15px] text-foreground leading-relaxed flex-1", dangerouslySetInnerHTML: { __html: s } })
+      return /* @__PURE__ */ jsx15("div", { className: "space-y-3", children: b.items.map((s, j) => /* @__PURE__ */ jsxs11("div", { className: "flex gap-3 items-start", children: [
+        /* @__PURE__ */ jsx15("div", { className: "bg-primary-dark text-primary-foreground text-xs font-bold w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5", children: j + 1 }),
+        /* @__PURE__ */ jsx15("p", { className: "text-[15px] text-foreground leading-relaxed flex-1", dangerouslySetInnerHTML: { __html: s } })
       ] }, j)) }, i);
     case "cta":
-      return /* @__PURE__ */ jsxs10(
+      return /* @__PURE__ */ jsxs11(
         "div",
         {
           className: "bg-primary-dark rounded-2xl p-6 sm:p-8 text-center my-4",
           children: [
-            /* @__PURE__ */ jsx14("h3", { className: "text-lg sm:text-xl font-bold text-primary-foreground mb-2", children: b.title }),
-            /* @__PURE__ */ jsx14("p", { className: "text-sm text-primary-mid mb-5", children: b.text }),
-            /* @__PURE__ */ jsx14(
+            /* @__PURE__ */ jsx15("h3", { className: "text-lg sm:text-xl font-bold text-primary-foreground mb-2", children: b.title }),
+            /* @__PURE__ */ jsx15("p", { className: "text-sm text-primary-mid mb-5", children: b.text }),
+            /* @__PURE__ */ jsx15(
               Link5,
               {
                 to: "/",
@@ -6883,7 +7082,7 @@ var renderBlock = (b, i) => {
         i
       );
     case "image":
-      return /* @__PURE__ */ jsx14(
+      return /* @__PURE__ */ jsx15(
         "img",
         {
           src: b.src,
@@ -6894,9 +7093,9 @@ var renderBlock = (b, i) => {
         i
       );
     case "table":
-      return /* @__PURE__ */ jsx14("div", { className: "overflow-x-auto rounded-xl border border-border", children: /* @__PURE__ */ jsxs10("table", { className: "w-full text-sm", children: [
-        /* @__PURE__ */ jsx14("thead", { className: "bg-primary-light/40", children: /* @__PURE__ */ jsx14("tr", { children: b.headers.map((h, j) => /* @__PURE__ */ jsx14("th", { className: "text-left font-bold text-primary-dark px-3 py-2 border-b border-border", children: h }, j)) }) }),
-        /* @__PURE__ */ jsx14("tbody", { children: b.rows.map((row, r) => /* @__PURE__ */ jsx14("tr", { className: "odd:bg-card even:bg-background", children: row.map((cell, c) => /* @__PURE__ */ jsx14(
+      return /* @__PURE__ */ jsx15("div", { className: "overflow-x-auto rounded-xl border border-border", children: /* @__PURE__ */ jsxs11("table", { className: "w-full text-sm", children: [
+        /* @__PURE__ */ jsx15("thead", { className: "bg-primary-light/40", children: /* @__PURE__ */ jsx15("tr", { children: b.headers.map((h, j) => /* @__PURE__ */ jsx15("th", { className: "text-left font-bold text-primary-dark px-3 py-2 border-b border-border", children: h }, j)) }) }),
+        /* @__PURE__ */ jsx15("tbody", { children: b.rows.map((row, r) => /* @__PURE__ */ jsx15("tr", { className: "odd:bg-card even:bg-background", children: row.map((cell, c) => /* @__PURE__ */ jsx15(
           "td",
           {
             className: "px-3 py-2 border-b border-border last:border-b-0 text-foreground align-top",
@@ -6906,25 +7105,27 @@ var renderBlock = (b, i) => {
         )) }, r)) })
       ] }) }, i);
     case "ul":
-      return /* @__PURE__ */ jsx14("ul", { className: "list-disc pl-5 space-y-1.5 text-[15px] text-foreground leading-relaxed marker:text-primary-mid", children: b.items.map((it, j) => /* @__PURE__ */ jsx14("li", { dangerouslySetInnerHTML: { __html: it } }, j)) }, i);
+      return /* @__PURE__ */ jsx15("ul", { className: "list-disc pl-5 space-y-1.5 text-[15px] text-foreground leading-relaxed marker:text-primary-mid", children: b.items.map((it, j) => /* @__PURE__ */ jsx15("li", { dangerouslySetInnerHTML: { __html: it } }, j)) }, i);
     case "divider":
-      return /* @__PURE__ */ jsx14("hr", { className: "border-t border-border my-2" }, i);
+      return /* @__PURE__ */ jsx15("hr", { className: "border-t border-border my-2" }, i);
     case "tldr":
-      return /* @__PURE__ */ jsxs10(
+      return /* @__PURE__ */ jsxs11(
         "div",
         {
           className: "bg-primary-light/60 border-l-[3px] border-primary-mid rounded-r-lg px-5 py-4",
           children: [
-            /* @__PURE__ */ jsx14("div", { className: "text-xs font-bold text-primary-dark uppercase tracking-wider mb-2", children: "Key Takeaways" }),
-            /* @__PURE__ */ jsx14("ul", { className: "list-disc pl-5 space-y-1.5 text-[15px] text-primary-dark leading-relaxed marker:text-primary-mid", children: b.items.map((it, j) => /* @__PURE__ */ jsx14("li", { dangerouslySetInnerHTML: { __html: it } }, j)) })
+            /* @__PURE__ */ jsx15("div", { className: "text-xs font-bold text-primary-dark uppercase tracking-wider mb-2", children: "Key Takeaways" }),
+            /* @__PURE__ */ jsx15("ul", { className: "list-disc pl-5 space-y-1.5 text-[15px] text-primary-dark leading-relaxed marker:text-primary-mid", children: b.items.map((it, j) => /* @__PURE__ */ jsx15("li", { dangerouslySetInnerHTML: { __html: it } }, j)) })
           ]
         },
         i
       );
+    case "rentCheck":
+      return /* @__PURE__ */ jsx15(RentGstChecker_default, {}, i);
     case "faq":
-      return /* @__PURE__ */ jsx14("div", { className: "flex flex-col gap-3", children: b.items.map((it, j) => /* @__PURE__ */ jsxs10("div", { className: "bg-card border border-border rounded-xl p-4", children: [
-        /* @__PURE__ */ jsx14("p", { className: "text-[15px] font-bold text-foreground mb-1.5", children: it.q }),
-        /* @__PURE__ */ jsx14(
+      return /* @__PURE__ */ jsx15("div", { className: "flex flex-col gap-3", children: b.items.map((it, j) => /* @__PURE__ */ jsxs11("div", { className: "bg-card border border-border rounded-xl p-4", children: [
+        /* @__PURE__ */ jsx15("p", { className: "text-[15px] font-bold text-foreground mb-1.5", children: it.q }),
+        /* @__PURE__ */ jsx15(
           "p",
           {
             className: "text-sm text-muted-foreground leading-relaxed",
@@ -6933,7 +7134,7 @@ var renderBlock = (b, i) => {
         )
       ] }, j)) }, i);
     case "sourceLink":
-      return /* @__PURE__ */ jsx14("p", { className: "text-xs", children: /* @__PURE__ */ jsx14(
+      return /* @__PURE__ */ jsx15("p", { className: "text-xs", children: /* @__PURE__ */ jsx15(
         "a",
         {
           href: b.href,
@@ -6976,58 +7177,58 @@ var BlogPost = () => {
     }
   }, [post]);
   if (!post) {
-    return /* @__PURE__ */ jsx14("div", { className: "min-h-screen bg-background flex items-center justify-center", children: /* @__PURE__ */ jsxs10("div", { className: "text-center", children: [
-      /* @__PURE__ */ jsx14("p", { className: "text-muted-foreground mb-3", children: "Post not found." }),
-      /* @__PURE__ */ jsx14(Link5, { to: "/blog", className: "text-primary-dark underline", children: "Back to blog" })
+    return /* @__PURE__ */ jsx15("div", { className: "min-h-screen bg-background flex items-center justify-center", children: /* @__PURE__ */ jsxs11("div", { className: "text-center", children: [
+      /* @__PURE__ */ jsx15("p", { className: "text-muted-foreground mb-3", children: "Post not found." }),
+      /* @__PURE__ */ jsx15(Link5, { to: "/blog", className: "text-primary-dark underline", children: "Back to blog" })
     ] }) });
   }
   const related = POSTS.filter((p) => p.slug !== post.slug).slice(0, 4);
-  return /* @__PURE__ */ jsxs10("div", { className: "min-h-screen bg-background", children: [
-    /* @__PURE__ */ jsx14(SiteHeader_default, { active: "blog" }),
-    /* @__PURE__ */ jsxs10("main", { className: "max-w-3xl mx-auto px-6 sm:px-8 py-8", children: [
-      /* @__PURE__ */ jsxs10("div", { className: "flex items-center gap-4 text-xs mb-4", children: [
-        /* @__PURE__ */ jsxs10(
+  return /* @__PURE__ */ jsxs11("div", { className: "min-h-screen bg-background", children: [
+    /* @__PURE__ */ jsx15(SiteHeader_default, { active: "blog" }),
+    /* @__PURE__ */ jsxs11("main", { className: "max-w-3xl mx-auto px-6 sm:px-8 py-8", children: [
+      /* @__PURE__ */ jsxs11("div", { className: "flex items-center gap-4 text-xs mb-4", children: [
+        /* @__PURE__ */ jsxs11(
           Link5,
           {
             to: "/blog",
             className: "inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground",
             children: [
-              /* @__PURE__ */ jsx14(ArrowLeft2, { className: "h-3.5 w-3.5" }),
+              /* @__PURE__ */ jsx15(ArrowLeft2, { className: "h-3.5 w-3.5" }),
               " All posts"
             ]
           }
         ),
-        /* @__PURE__ */ jsxs10(
+        /* @__PURE__ */ jsxs11(
           Link5,
           {
             to: "/",
             className: "inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground",
             children: [
-              /* @__PURE__ */ jsx14(Home, { className: "h-3.5 w-3.5" }),
+              /* @__PURE__ */ jsx15(Home, { className: "h-3.5 w-3.5" }),
               " Home"
             ]
           }
         )
       ] }),
-      /* @__PURE__ */ jsxs10("article", { className: "bg-card rounded-2xl border border-border p-6 sm:p-8", children: [
-        /* @__PURE__ */ jsxs10("div", { className: "flex items-center gap-2 text-[0.7rem] text-muted-foreground mb-3", children: [
-          /* @__PURE__ */ jsx14("span", { className: "bg-primary-light text-primary-dark px-2 py-0.5 rounded-full font-semibold", children: post.category }),
-          /* @__PURE__ */ jsx14("span", { children: new Date(post.date).toLocaleDateString("en-IN", {
+      /* @__PURE__ */ jsxs11("article", { className: "bg-card rounded-2xl border border-border p-6 sm:p-8", children: [
+        /* @__PURE__ */ jsxs11("div", { className: "flex items-center gap-2 text-[0.7rem] text-muted-foreground mb-3", children: [
+          /* @__PURE__ */ jsx15("span", { className: "bg-primary-light text-primary-dark px-2 py-0.5 rounded-full font-semibold", children: post.category }),
+          /* @__PURE__ */ jsx15("span", { children: new Date(post.date).toLocaleDateString("en-IN", {
             day: "numeric",
             month: "long",
             year: "numeric"
           }) }),
-          /* @__PURE__ */ jsxs10("span", { children: [
+          /* @__PURE__ */ jsxs11("span", { children: [
             "\xB7 ",
             post.readTime,
             " read"
           ] })
         ] }),
-        /* @__PURE__ */ jsx14("h1", { className: "text-2xl sm:text-3xl font-bold tracking-tight mb-2 text-foreground", children: post.title }),
-        /* @__PURE__ */ jsxs10("div", { className: "text-xs text-muted-foreground mb-5", children: [
+        /* @__PURE__ */ jsx15("h1", { className: "text-2xl sm:text-3xl font-bold tracking-tight mb-2 text-foreground", children: post.title }),
+        /* @__PURE__ */ jsxs11("div", { className: "text-xs text-muted-foreground mb-5", children: [
           "By ",
           post.author ?? "GST Calculator Team",
-          post.updated && post.updated !== post.date && /* @__PURE__ */ jsxs10(Fragment2, { children: [
+          post.updated && post.updated !== post.date && /* @__PURE__ */ jsxs11(Fragment3, { children: [
             " ",
             "\xB7 Last updated",
             " ",
@@ -7038,35 +7239,35 @@ var BlogPost = () => {
             })
           ] })
         ] }),
-        /* @__PURE__ */ jsx14("div", { className: "space-y-4", children: post.body.map(renderBlock) }),
-        /* @__PURE__ */ jsxs10("div", { className: "bg-background border border-border rounded-2xl p-5 mt-10", children: [
-          /* @__PURE__ */ jsx14("h3", { className: "text-sm font-bold text-foreground mb-3", children: "More from GST Calculator" }),
-          /* @__PURE__ */ jsx14("div", { className: "flex flex-col gap-2.5", children: related.map((r) => /* @__PURE__ */ jsxs10(
+        /* @__PURE__ */ jsx15("div", { className: "space-y-4", children: post.body.map(renderBlock) }),
+        /* @__PURE__ */ jsxs11("div", { className: "bg-background border border-border rounded-2xl p-5 mt-10", children: [
+          /* @__PURE__ */ jsx15("h3", { className: "text-sm font-bold text-foreground mb-3", children: "More from GST Calculator" }),
+          /* @__PURE__ */ jsx15("div", { className: "flex flex-col gap-2.5", children: related.map((r) => /* @__PURE__ */ jsxs11(
             Link5,
             {
               to: `/blog/${r.slug}`,
               className: "flex gap-2.5 items-start group",
               children: [
-                /* @__PURE__ */ jsx14("span", { className: "text-[10px] bg-primary-light text-primary-dark px-2 py-0.5 rounded-full font-semibold border border-primary-mid/30 flex-shrink-0 mt-0.5", children: r.category }),
-                /* @__PURE__ */ jsx14("span", { className: "text-sm text-foreground group-hover:text-primary-dark transition-colors leading-snug", children: r.title })
+                /* @__PURE__ */ jsx15("span", { className: "text-[10px] bg-primary-light text-primary-dark px-2 py-0.5 rounded-full font-semibold border border-primary-mid/30 flex-shrink-0 mt-0.5", children: r.category }),
+                /* @__PURE__ */ jsx15("span", { className: "text-sm text-foreground group-hover:text-primary-dark transition-colors leading-snug", children: r.title })
               ]
             },
             r.slug
           )) })
         ] }),
-        /* @__PURE__ */ jsxs10("div", { className: "flex items-center gap-4 text-sm mt-6", children: [
-          /* @__PURE__ */ jsxs10(Link5, { to: "/blog", className: "text-primary-dark hover:underline inline-flex items-center gap-1.5", children: [
-            /* @__PURE__ */ jsx14(ArrowLeft2, { className: "h-3.5 w-3.5" }),
+        /* @__PURE__ */ jsxs11("div", { className: "flex items-center gap-4 text-sm mt-6", children: [
+          /* @__PURE__ */ jsxs11(Link5, { to: "/blog", className: "text-primary-dark hover:underline inline-flex items-center gap-1.5", children: [
+            /* @__PURE__ */ jsx15(ArrowLeft2, { className: "h-3.5 w-3.5" }),
             " All articles"
           ] }),
-          /* @__PURE__ */ jsxs10(Link5, { to: "/", className: "text-primary-dark hover:underline inline-flex items-center gap-1.5", children: [
-            /* @__PURE__ */ jsx14(Home, { className: "h-3.5 w-3.5" }),
+          /* @__PURE__ */ jsxs11(Link5, { to: "/", className: "text-primary-dark hover:underline inline-flex items-center gap-1.5", children: [
+            /* @__PURE__ */ jsx15(Home, { className: "h-3.5 w-3.5" }),
             " Back to calculator"
           ] })
         ] })
       ] })
     ] }),
-    /* @__PURE__ */ jsx14(SiteFooter_default, {})
+    /* @__PURE__ */ jsx15(SiteFooter_default, {})
   ] });
 };
 var BlogPost_default = BlogPost;
@@ -7075,7 +7276,7 @@ var BlogPost_default = BlogPost;
 import { useEffect as useEffect8 } from "react";
 import { Link as Link6 } from "react-router-dom";
 import { ArrowLeft as ArrowLeft3 } from "lucide-react";
-import { jsx as jsx15, jsxs as jsxs11 } from "react/jsx-runtime";
+import { jsx as jsx16, jsxs as jsxs12 } from "react/jsx-runtime";
 var Privacy = () => {
   useEffect8(() => {
     setPageSeo({
@@ -7086,127 +7287,127 @@ var Privacy = () => {
     });
   }, []);
   const lastUpdated = "April 2025";
-  return /* @__PURE__ */ jsxs11("div", { className: "min-h-screen bg-background", children: [
-    /* @__PURE__ */ jsx15(SiteHeader_default, { active: "privacy" }),
-    /* @__PURE__ */ jsxs11("header", { className: "bg-primary-dark px-6 sm:px-8 pb-8 text-primary-foreground", children: [
-      /* @__PURE__ */ jsxs11(Link6, { to: "/", className: "inline-flex items-center gap-1.5 text-primary-mid text-xs hover:text-primary-foreground mb-3", children: [
-        /* @__PURE__ */ jsx15(ArrowLeft3, { className: "h-3.5 w-3.5" }),
+  return /* @__PURE__ */ jsxs12("div", { className: "min-h-screen bg-background", children: [
+    /* @__PURE__ */ jsx16(SiteHeader_default, { active: "privacy" }),
+    /* @__PURE__ */ jsxs12("header", { className: "bg-primary-dark px-6 sm:px-8 pb-8 text-primary-foreground", children: [
+      /* @__PURE__ */ jsxs12(Link6, { to: "/", className: "inline-flex items-center gap-1.5 text-primary-mid text-xs hover:text-primary-foreground mb-3", children: [
+        /* @__PURE__ */ jsx16(ArrowLeft3, { className: "h-3.5 w-3.5" }),
         " Back to calculator"
       ] }),
-      /* @__PURE__ */ jsx15("h1", { className: "text-3xl sm:text-4xl font-bold tracking-tight", children: "Privacy Policy" }),
-      /* @__PURE__ */ jsxs11("p", { className: "text-primary-mid text-sm mt-1", children: [
+      /* @__PURE__ */ jsx16("h1", { className: "text-3xl sm:text-4xl font-bold tracking-tight", children: "Privacy Policy" }),
+      /* @__PURE__ */ jsxs12("p", { className: "text-primary-mid text-sm mt-1", children: [
         "Last updated: ",
         lastUpdated
       ] })
     ] }),
-    /* @__PURE__ */ jsx15("main", { className: "max-w-3xl mx-auto px-6 sm:px-8 py-8", children: /* @__PURE__ */ jsxs11("article", { className: "bg-card rounded-2xl border border-border p-6 sm:p-8 space-y-6 text-sm leading-relaxed text-foreground", children: [
-      /* @__PURE__ */ jsx15("section", { children: /* @__PURE__ */ jsxs11("p", { className: "text-muted-foreground", children: [
+    /* @__PURE__ */ jsx16("main", { className: "max-w-3xl mx-auto px-6 sm:px-8 py-8", children: /* @__PURE__ */ jsxs12("article", { className: "bg-card rounded-2xl border border-border p-6 sm:p-8 space-y-6 text-sm leading-relaxed text-foreground", children: [
+      /* @__PURE__ */ jsx16("section", { children: /* @__PURE__ */ jsxs12("p", { className: "text-muted-foreground", children: [
         "GST Calculator (",
-        /* @__PURE__ */ jsx15("strong", { className: "text-foreground", children: "gstcalculator.me" }),
+        /* @__PURE__ */ jsx16("strong", { className: "text-foreground", children: "gstcalculator.me" }),
         ") is a free, browser-based tool. We've built it to be useful without being invasive \u2014 this page explains exactly what happens to your data when you use the site."
       ] }) }),
-      /* @__PURE__ */ jsxs11("section", { children: [
-        /* @__PURE__ */ jsx15("h2", { className: "text-lg font-bold mb-2", children: "1. No accounts, no personal data collection" }),
-        /* @__PURE__ */ jsx15("p", { className: "text-muted-foreground", children: "You do not need to create an account, log in, or provide any personal information to use GST Calculator. We do not collect names, email addresses, phone numbers, GSTIN, PAN, or any other personally identifiable information." })
+      /* @__PURE__ */ jsxs12("section", { children: [
+        /* @__PURE__ */ jsx16("h2", { className: "text-lg font-bold mb-2", children: "1. No accounts, no personal data collection" }),
+        /* @__PURE__ */ jsx16("p", { className: "text-muted-foreground", children: "You do not need to create an account, log in, or provide any personal information to use GST Calculator. We do not collect names, email addresses, phone numbers, GSTIN, PAN, or any other personally identifiable information." })
       ] }),
-      /* @__PURE__ */ jsxs11("section", { children: [
-        /* @__PURE__ */ jsx15("h2", { className: "text-lg font-bold mb-2", children: "2. Your financial inputs stay on your device" }),
-        /* @__PURE__ */ jsxs11("p", { className: "text-muted-foreground", children: [
+      /* @__PURE__ */ jsxs12("section", { children: [
+        /* @__PURE__ */ jsx16("h2", { className: "text-lg font-bold mb-2", children: "2. Your financial inputs stay on your device" }),
+        /* @__PURE__ */ jsxs12("p", { className: "text-muted-foreground", children: [
           "The amounts you enter into the calculator, the GST slab you choose, the inclusive/exclusive mode, and the intra-/inter-state toggle are processed ",
-          /* @__PURE__ */ jsx15("strong", { className: "text-foreground", children: "entirely in your browser" }),
+          /* @__PURE__ */ jsx16("strong", { className: "text-foreground", children: "entirely in your browser" }),
           ". These values are ",
-          /* @__PURE__ */ jsx15("strong", { className: "text-foreground", children: "never transmitted to our servers" }),
+          /* @__PURE__ */ jsx16("strong", { className: "text-foreground", children: "never transmitted to our servers" }),
           " and are ",
-          /* @__PURE__ */ jsx15("strong", { className: "text-foreground", children: "never logged or stored server-side" }),
+          /* @__PURE__ */ jsx16("strong", { className: "text-foreground", children: "never logged or stored server-side" }),
           "."
         ] })
       ] }),
-      /* @__PURE__ */ jsxs11("section", { children: [
-        /* @__PURE__ */ jsx15("h2", { className: "text-lg font-bold mb-2", children: "3. localStorage \u2014 what we store on your device" }),
-        /* @__PURE__ */ jsxs11("p", { className: "text-muted-foreground mb-2", children: [
+      /* @__PURE__ */ jsxs12("section", { children: [
+        /* @__PURE__ */ jsx16("h2", { className: "text-lg font-bold mb-2", children: "3. localStorage \u2014 what we store on your device" }),
+        /* @__PURE__ */ jsxs12("p", { className: "text-muted-foreground mb-2", children: [
           "To make the calculator more useful on repeat visits, we save a small amount of data in your browser's ",
-          /* @__PURE__ */ jsx15("strong", { className: "text-foreground", children: "localStorage" }),
+          /* @__PURE__ */ jsx16("strong", { className: "text-foreground", children: "localStorage" }),
           ". This data lives on your device only and is never sent to us."
         ] }),
-        /* @__PURE__ */ jsxs11("ul", { className: "list-disc pl-5 text-muted-foreground space-y-1", children: [
-          /* @__PURE__ */ jsx15("li", { children: "Your last entered amount, selected slab, mode and transaction type \u2014 so you can resume where you left off." }),
-          /* @__PURE__ */ jsx15("li", { children: "A visit counter and calculation count \u2014 used to decide which contextual tip to show." }),
-          /* @__PURE__ */ jsx15("li", { children: "Dismissal flags for tips you've already closed, so we don't nag you." })
+        /* @__PURE__ */ jsxs12("ul", { className: "list-disc pl-5 text-muted-foreground space-y-1", children: [
+          /* @__PURE__ */ jsx16("li", { children: "Your last entered amount, selected slab, mode and transaction type \u2014 so you can resume where you left off." }),
+          /* @__PURE__ */ jsx16("li", { children: "A visit counter and calculation count \u2014 used to decide which contextual tip to show." }),
+          /* @__PURE__ */ jsx16("li", { children: "Dismissal flags for tips you've already closed, so we don't nag you." })
         ] }),
-        /* @__PURE__ */ jsx15("p", { className: "text-muted-foreground mt-2", children: "localStorage data is not a cookie, is not shared across sites, and is not accessible to any third party." })
+        /* @__PURE__ */ jsx16("p", { className: "text-muted-foreground mt-2", children: "localStorage data is not a cookie, is not shared across sites, and is not accessible to any third party." })
       ] }),
-      /* @__PURE__ */ jsxs11("section", { children: [
-        /* @__PURE__ */ jsx15("h2", { className: "text-lg font-bold mb-2", children: "4. Google AdSense" }),
-        /* @__PURE__ */ jsxs11("p", { className: "text-muted-foreground", children: [
+      /* @__PURE__ */ jsxs12("section", { children: [
+        /* @__PURE__ */ jsx16("h2", { className: "text-lg font-bold mb-2", children: "4. Google AdSense" }),
+        /* @__PURE__ */ jsxs12("p", { className: "text-muted-foreground", children: [
           "We display ads served by Google AdSense to keep this tool free. Google and its partners use cookies and similar technologies to serve ads based on your prior visits to this site and other sites on the internet. Google's use of advertising cookies enables it and its partners to serve ads to you. You can opt out of personalised advertising by visiting",
           " ",
-          /* @__PURE__ */ jsx15("a", { href: "https://www.google.com/settings/ads", target: "_blank", rel: "noopener noreferrer", className: "text-primary-dark underline", children: "Google Ads Settings" }),
+          /* @__PURE__ */ jsx16("a", { href: "https://www.google.com/settings/ads", target: "_blank", rel: "noopener noreferrer", className: "text-primary-dark underline", children: "Google Ads Settings" }),
           " ",
           "or",
           " ",
-          /* @__PURE__ */ jsx15("a", { href: "https://www.aboutads.info", target: "_blank", rel: "noopener noreferrer", className: "text-primary-dark underline", children: "aboutads.info" }),
+          /* @__PURE__ */ jsx16("a", { href: "https://www.aboutads.info", target: "_blank", rel: "noopener noreferrer", className: "text-primary-dark underline", children: "aboutads.info" }),
           "."
         ] })
       ] }),
-      /* @__PURE__ */ jsxs11("section", { children: [
-        /* @__PURE__ */ jsx15("h2", { className: "text-lg font-bold mb-2", children: "5. Google Analytics" }),
-        /* @__PURE__ */ jsxs11("p", { className: "text-muted-foreground", children: [
+      /* @__PURE__ */ jsxs12("section", { children: [
+        /* @__PURE__ */ jsx16("h2", { className: "text-lg font-bold mb-2", children: "5. Google Analytics" }),
+        /* @__PURE__ */ jsxs12("p", { className: "text-muted-foreground", children: [
           "We use Google Analytics to understand aggregate traffic patterns \u2014 pages visited, country, device type, referral source. Google Analytics sets cookies on your device to do this. We do ",
-          /* @__PURE__ */ jsx15("strong", { className: "text-foreground", children: "not" }),
+          /* @__PURE__ */ jsx16("strong", { className: "text-foreground", children: "not" }),
           " send any of your calculator inputs or outputs to Analytics. You can opt out using the",
           " ",
-          /* @__PURE__ */ jsx15("a", { href: "https://tools.google.com/dlpage/gaoptout", target: "_blank", rel: "noopener noreferrer", className: "text-primary-dark underline", children: "Google Analytics opt-out browser add-on" }),
+          /* @__PURE__ */ jsx16("a", { href: "https://tools.google.com/dlpage/gaoptout", target: "_blank", rel: "noopener noreferrer", className: "text-primary-dark underline", children: "Google Analytics opt-out browser add-on" }),
           "."
         ] })
       ] }),
-      /* @__PURE__ */ jsxs11("section", { children: [
-        /* @__PURE__ */ jsx15("h2", { className: "text-lg font-bold mb-2", children: "6. Clearing your stored preferences" }),
-        /* @__PURE__ */ jsx15("p", { className: "text-muted-foreground mb-2", children: "You can wipe everything we've stored on your device at any time, with no impact on the site's functionality:" }),
-        /* @__PURE__ */ jsxs11("ul", { className: "list-disc pl-5 text-muted-foreground space-y-1", children: [
-          /* @__PURE__ */ jsxs11("li", { children: [
-            /* @__PURE__ */ jsx15("strong", { className: "text-foreground", children: "Chrome / Edge:" }),
+      /* @__PURE__ */ jsxs12("section", { children: [
+        /* @__PURE__ */ jsx16("h2", { className: "text-lg font-bold mb-2", children: "6. Clearing your stored preferences" }),
+        /* @__PURE__ */ jsx16("p", { className: "text-muted-foreground mb-2", children: "You can wipe everything we've stored on your device at any time, with no impact on the site's functionality:" }),
+        /* @__PURE__ */ jsxs12("ul", { className: "list-disc pl-5 text-muted-foreground space-y-1", children: [
+          /* @__PURE__ */ jsxs12("li", { children: [
+            /* @__PURE__ */ jsx16("strong", { className: "text-foreground", children: "Chrome / Edge:" }),
             ' Settings \u2192 Privacy and security \u2192 Clear browsing data \u2192 tick "Cookies and other site data" for gstcalculator.me.'
           ] }),
-          /* @__PURE__ */ jsxs11("li", { children: [
-            /* @__PURE__ */ jsx15("strong", { className: "text-foreground", children: "Firefox:" }),
+          /* @__PURE__ */ jsxs12("li", { children: [
+            /* @__PURE__ */ jsx16("strong", { className: "text-foreground", children: "Firefox:" }),
             " Settings \u2192 Privacy & Security \u2192 Cookies and Site Data \u2192 Manage Data \u2192 search gstcalculator.me \u2192 Remove."
           ] }),
-          /* @__PURE__ */ jsxs11("li", { children: [
-            /* @__PURE__ */ jsx15("strong", { className: "text-foreground", children: "Safari:" }),
+          /* @__PURE__ */ jsxs12("li", { children: [
+            /* @__PURE__ */ jsx16("strong", { className: "text-foreground", children: "Safari:" }),
             " Settings \u2192 Privacy \u2192 Manage Website Data \u2192 search gstcalculator.me \u2192 Remove."
           ] }),
-          /* @__PURE__ */ jsxs11("li", { children: [
+          /* @__PURE__ */ jsxs12("li", { children: [
             "Or open DevTools (F12) \u2192 Application \u2192 Local Storage \u2192 right-click ",
-            /* @__PURE__ */ jsx15("code", { className: "bg-muted px-1 rounded", children: "gstcalculator.me" }),
+            /* @__PURE__ */ jsx16("code", { className: "bg-muted px-1 rounded", children: "gstcalculator.me" }),
             " \u2192 Clear."
           ] })
         ] })
       ] }),
-      /* @__PURE__ */ jsxs11("section", { children: [
-        /* @__PURE__ */ jsx15("h2", { className: "text-lg font-bold mb-2", children: "7. Children's privacy" }),
-        /* @__PURE__ */ jsx15("p", { className: "text-muted-foreground", children: "GST Calculator is not directed to children under 13 and we do not knowingly collect any information from them." })
+      /* @__PURE__ */ jsxs12("section", { children: [
+        /* @__PURE__ */ jsx16("h2", { className: "text-lg font-bold mb-2", children: "7. Children's privacy" }),
+        /* @__PURE__ */ jsx16("p", { className: "text-muted-foreground", children: "GST Calculator is not directed to children under 13 and we do not knowingly collect any information from them." })
       ] }),
-      /* @__PURE__ */ jsxs11("section", { children: [
-        /* @__PURE__ */ jsx15("h2", { className: "text-lg font-bold mb-2", children: "8. Changes to this policy" }),
-        /* @__PURE__ */ jsx15("p", { className: "text-muted-foreground", children: `If we update this policy we'll change the "Last updated" date at the top. Material changes will be highlighted on the homepage for at least a week.` })
+      /* @__PURE__ */ jsxs12("section", { children: [
+        /* @__PURE__ */ jsx16("h2", { className: "text-lg font-bold mb-2", children: "8. Changes to this policy" }),
+        /* @__PURE__ */ jsx16("p", { className: "text-muted-foreground", children: `If we update this policy we'll change the "Last updated" date at the top. Material changes will be highlighted on the homepage for at least a week.` })
       ] }),
-      /* @__PURE__ */ jsxs11("section", { children: [
-        /* @__PURE__ */ jsx15("h2", { className: "text-lg font-bold mb-2", children: "9. Contact" }),
-        /* @__PURE__ */ jsxs11("p", { className: "text-muted-foreground", children: [
+      /* @__PURE__ */ jsxs12("section", { children: [
+        /* @__PURE__ */ jsx16("h2", { className: "text-lg font-bold mb-2", children: "9. Contact" }),
+        /* @__PURE__ */ jsxs12("p", { className: "text-muted-foreground", children: [
           "Questions about this policy? Reach out via the contact details on",
           " ",
-          /* @__PURE__ */ jsx15("strong", { className: "text-foreground", children: "gstcalculator.me" }),
+          /* @__PURE__ */ jsx16("strong", { className: "text-foreground", children: "gstcalculator.me" }),
           "."
         ] })
       ] })
     ] }) }),
-    /* @__PURE__ */ jsx15(SiteFooter_default, {})
+    /* @__PURE__ */ jsx16(SiteFooter_default, {})
   ] });
 };
 var Privacy_default = Privacy;
 
 // src/pages/LateFeeCalculator.tsx
-import { useEffect as useEffect9, useRef as useRef2, useState as useState6 } from "react";
+import { useEffect as useEffect9, useRef as useRef2, useState as useState7 } from "react";
 import { Link as Link7 } from "react-router-dom";
 import { ArrowLeft as ArrowLeft4 } from "lucide-react";
 
@@ -7238,7 +7439,7 @@ var monthlyDueDate = (type, period) => {
 };
 
 // src/pages/LateFeeCalculator.tsx
-import { jsx as jsx16, jsxs as jsxs12 } from "react/jsx-runtime";
+import { jsx as jsx17, jsxs as jsxs13 } from "react/jsx-runtime";
 var SOURCES = {
   n19: "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-19-central-tax-english-2021.pdf",
   n20: "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-20-central-tax-english-2021.pdf",
@@ -7264,7 +7465,7 @@ var FAQ = [
     answer: "The late fee is charged under CGST and SGST (or UTGST) in equal halves; there is no separate IGST late fee on these returns."
   }
 ];
-var inr = (n) => "\u20B9" + Math.round(n).toLocaleString("en-IN");
+var inr2 = (n) => "\u20B9" + Math.round(n).toLocaleString("en-IN");
 var today = () => (/* @__PURE__ */ new Date()).toISOString().slice(0, 10);
 var lastMonth = () => {
   const d = /* @__PURE__ */ new Date();
@@ -7300,13 +7501,13 @@ var LateFeeCalculator = () => {
     setWebApplicationSchema({ name: "GST Late Fee Calculator", description: DESCRIPTION });
     setFAQPageSchema(FAQ);
   }, []);
-  const [type, setType] = useState6("GSTR-3B");
-  const [period, setPeriod] = useState6(lastMonth());
-  const [due, setDue] = useState6(monthlyDueDate("GSTR-3B", lastMonth()));
-  const [filed, setFiled] = useState6(today());
-  const [nil, setNil] = useState6(false);
-  const [slab, setSlab] = useState6("upto1.5");
-  const [tax, setTax] = useState6("");
+  const [type, setType] = useState7("GSTR-3B");
+  const [period, setPeriod] = useState7(lastMonth());
+  const [due, setDue] = useState7(monthlyDueDate("GSTR-3B", lastMonth()));
+  const [filed, setFiled] = useState7(today());
+  const [nil, setNil] = useState7(false);
+  const [slab, setSlab] = useState7("upto1.5");
+  const [tax, setTax] = useState7("");
   useEffect9(() => {
     setDue(monthlyDueDate(type, period));
   }, [type, period]);
@@ -7328,59 +7529,59 @@ var LateFeeCalculator = () => {
   }, [type, nil, slab, days, fee.capped]);
   const field = "w-full rounded-lg border border-border bg-background px-3 py-2 text-sm";
   const label = "block text-xs font-semibold text-muted-foreground mb-1";
-  return /* @__PURE__ */ jsxs12("div", { className: "min-h-screen bg-background", children: [
-    /* @__PURE__ */ jsx16(SiteHeader_default, { active: "home" }),
-    /* @__PURE__ */ jsxs12("header", { className: "bg-primary-dark px-6 sm:px-8 pb-8 text-primary-foreground", children: [
-      /* @__PURE__ */ jsxs12(Link7, { to: "/", className: "inline-flex items-center gap-1.5 text-primary-mid text-xs hover:text-primary-foreground mb-3", children: [
-        /* @__PURE__ */ jsx16(ArrowLeft4, { className: "h-3.5 w-3.5" }),
+  return /* @__PURE__ */ jsxs13("div", { className: "min-h-screen bg-background", children: [
+    /* @__PURE__ */ jsx17(SiteHeader_default, { active: "home" }),
+    /* @__PURE__ */ jsxs13("header", { className: "bg-primary-dark px-6 sm:px-8 pb-8 text-primary-foreground", children: [
+      /* @__PURE__ */ jsxs13(Link7, { to: "/", className: "inline-flex items-center gap-1.5 text-primary-mid text-xs hover:text-primary-foreground mb-3", children: [
+        /* @__PURE__ */ jsx17(ArrowLeft4, { className: "h-3.5 w-3.5" }),
         " GST calculator"
       ] }),
-      /* @__PURE__ */ jsx16("h1", { className: "text-3xl sm:text-4xl font-bold tracking-tight", children: "GST late fee calculator" }),
-      /* @__PURE__ */ jsx16("p", { className: "text-primary-mid text-sm mt-2 max-w-2xl", children: "For a late GSTR-3B or GSTR-1. Enter the dates and your turnover; you get the late fee split into CGST and SGST, plus 18% interest if tax was paid late." })
+      /* @__PURE__ */ jsx17("h1", { className: "text-3xl sm:text-4xl font-bold tracking-tight", children: "GST late fee calculator" }),
+      /* @__PURE__ */ jsx17("p", { className: "text-primary-mid text-sm mt-2 max-w-2xl", children: "For a late GSTR-3B or GSTR-1. Enter the dates and your turnover; you get the late fee split into CGST and SGST, plus 18% interest if tax was paid late." })
     ] }),
-    /* @__PURE__ */ jsxs12("main", { className: "max-w-3xl mx-auto px-6 sm:px-8 py-8 space-y-8", children: [
-      /* @__PURE__ */ jsxs12("section", { className: "bg-card rounded-2xl border border-border p-6 sm:p-8 space-y-5", children: [
-        /* @__PURE__ */ jsxs12("div", { className: "grid sm:grid-cols-2 gap-4", children: [
-          /* @__PURE__ */ jsxs12("div", { children: [
-            /* @__PURE__ */ jsx16("label", { className: label, htmlFor: "lf-type", children: "Return" }),
-            /* @__PURE__ */ jsxs12("select", { id: "lf-type", className: field, value: type, onChange: (e) => setType(e.target.value), children: [
-              /* @__PURE__ */ jsx16("option", { value: "GSTR-3B", children: "GSTR-3B" }),
-              /* @__PURE__ */ jsx16("option", { value: "GSTR-1", children: "GSTR-1" })
+    /* @__PURE__ */ jsxs13("main", { className: "max-w-3xl mx-auto px-6 sm:px-8 py-8 space-y-8", children: [
+      /* @__PURE__ */ jsxs13("section", { className: "bg-card rounded-2xl border border-border p-6 sm:p-8 space-y-5", children: [
+        /* @__PURE__ */ jsxs13("div", { className: "grid sm:grid-cols-2 gap-4", children: [
+          /* @__PURE__ */ jsxs13("div", { children: [
+            /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "lf-type", children: "Return" }),
+            /* @__PURE__ */ jsxs13("select", { id: "lf-type", className: field, value: type, onChange: (e) => setType(e.target.value), children: [
+              /* @__PURE__ */ jsx17("option", { value: "GSTR-3B", children: "GSTR-3B" }),
+              /* @__PURE__ */ jsx17("option", { value: "GSTR-1", children: "GSTR-1" })
             ] })
           ] }),
-          /* @__PURE__ */ jsxs12("div", { children: [
-            /* @__PURE__ */ jsx16("label", { className: label, htmlFor: "lf-period", children: "Tax period (month)" }),
-            /* @__PURE__ */ jsx16("input", { id: "lf-period", type: "month", className: field, value: period, onChange: (e) => setPeriod(e.target.value) })
+          /* @__PURE__ */ jsxs13("div", { children: [
+            /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "lf-period", children: "Tax period (month)" }),
+            /* @__PURE__ */ jsx17("input", { id: "lf-period", type: "month", className: field, value: period, onChange: (e) => setPeriod(e.target.value) })
           ] }),
-          /* @__PURE__ */ jsxs12("div", { children: [
-            /* @__PURE__ */ jsx16("label", { className: label, htmlFor: "lf-due", children: "Due date" }),
-            /* @__PURE__ */ jsx16("input", { id: "lf-due", type: "date", className: field, value: due, onChange: (e) => setDue(e.target.value) }),
-            /* @__PURE__ */ jsxs12("p", { className: "text-[11px] text-muted-foreground mt-1", children: [
+          /* @__PURE__ */ jsxs13("div", { children: [
+            /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "lf-due", children: "Due date" }),
+            /* @__PURE__ */ jsx17("input", { id: "lf-due", type: "date", className: field, value: due, onChange: (e) => setDue(e.target.value) }),
+            /* @__PURE__ */ jsxs13("p", { className: "text-[11px] text-muted-foreground mt-1", children: [
               "Filled in for monthly filers (",
               type === "GSTR-1" ? "11th" : "20th",
               " of next month). QRMP filers and extended deadlines: change it."
             ] })
           ] }),
-          /* @__PURE__ */ jsxs12("div", { children: [
-            /* @__PURE__ */ jsx16("label", { className: label, htmlFor: "lf-filed", children: "Date filed (or planned)" }),
-            /* @__PURE__ */ jsx16("input", { id: "lf-filed", type: "date", className: field, value: filed, onChange: (e) => setFiled(e.target.value) })
+          /* @__PURE__ */ jsxs13("div", { children: [
+            /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "lf-filed", children: "Date filed (or planned)" }),
+            /* @__PURE__ */ jsx17("input", { id: "lf-filed", type: "date", className: field, value: filed, onChange: (e) => setFiled(e.target.value) })
           ] }),
-          /* @__PURE__ */ jsxs12("div", { children: [
-            /* @__PURE__ */ jsx16("label", { className: label, htmlFor: "lf-slab", children: "Turnover in the previous financial year" }),
-            /* @__PURE__ */ jsx16("select", { id: "lf-slab", className: field, value: slab, onChange: (e) => setSlab(e.target.value), children: Object.keys(SLAB_LABEL).map((s) => /* @__PURE__ */ jsx16("option", { value: s, children: SLAB_LABEL[s] }, s)) })
+          /* @__PURE__ */ jsxs13("div", { children: [
+            /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "lf-slab", children: "Turnover in the previous financial year" }),
+            /* @__PURE__ */ jsx17("select", { id: "lf-slab", className: field, value: slab, onChange: (e) => setSlab(e.target.value), children: Object.keys(SLAB_LABEL).map((s) => /* @__PURE__ */ jsx17("option", { value: s, children: SLAB_LABEL[s] }, s)) })
           ] }),
-          /* @__PURE__ */ jsx16("div", { className: "flex items-end", children: /* @__PURE__ */ jsxs12("label", { className: "inline-flex items-center gap-2 text-sm font-medium cursor-pointer", children: [
-            /* @__PURE__ */ jsx16("input", { type: "checkbox", checked: nil, onChange: (e) => setNil(e.target.checked), className: "h-4 w-4" }),
+          /* @__PURE__ */ jsx17("div", { className: "flex items-end", children: /* @__PURE__ */ jsxs13("label", { className: "inline-flex items-center gap-2 text-sm font-medium cursor-pointer", children: [
+            /* @__PURE__ */ jsx17("input", { type: "checkbox", checked: nil, onChange: (e) => setNil(e.target.checked), className: "h-4 w-4" }),
             "Nil return (no sales, no tax)"
           ] }) }),
-          showInterest && /* @__PURE__ */ jsxs12("div", { className: "sm:col-span-2", children: [
-            /* @__PURE__ */ jsx16("label", { className: label, htmlFor: "lf-tax", children: "Tax paid in cash after the due date (optional, for interest)" }),
-            /* @__PURE__ */ jsx16("input", { id: "lf-tax", inputMode: "decimal", placeholder: "e.g. 100000", className: field, value: tax, onChange: (e) => setTax(e.target.value) })
+          showInterest && /* @__PURE__ */ jsxs13("div", { className: "sm:col-span-2", children: [
+            /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "lf-tax", children: "Tax paid in cash after the due date (optional, for interest)" }),
+            /* @__PURE__ */ jsx17("input", { id: "lf-tax", inputMode: "decimal", placeholder: "e.g. 100000", className: field, value: tax, onChange: (e) => setTax(e.target.value) })
           ] })
         ] }),
-        /* @__PURE__ */ jsx16("div", { className: "rounded-xl bg-primary-light/30 border border-border p-5", "aria-live": "polite", children: days <= 0 ? /* @__PURE__ */ jsx16("p", { className: "text-sm font-semibold", children: "Filed on or before the due date: no late fee." }) : /* @__PURE__ */ jsxs12("div", { className: "space-y-2 text-sm", children: [
-          /* @__PURE__ */ jsxs12("p", { className: "text-base", children: [
-            /* @__PURE__ */ jsxs12("strong", { children: [
+        /* @__PURE__ */ jsx17("div", { className: "rounded-xl bg-primary-light/30 border border-border p-5", "aria-live": "polite", children: days <= 0 ? /* @__PURE__ */ jsx17("p", { className: "text-sm font-semibold", children: "Filed on or before the due date: no late fee." }) : /* @__PURE__ */ jsxs13("div", { className: "space-y-2 text-sm", children: [
+          /* @__PURE__ */ jsxs13("p", { className: "text-base", children: [
+            /* @__PURE__ */ jsxs13("strong", { children: [
               days,
               " day",
               days === 1 ? "" : "s",
@@ -7388,187 +7589,187 @@ var LateFeeCalculator = () => {
             ] }),
             " Late fee:",
             " ",
-            /* @__PURE__ */ jsx16("strong", { className: "text-lg", children: inr(fee.total) }),
+            /* @__PURE__ */ jsx17("strong", { className: "text-lg", children: inr2(fee.total) }),
             " ",
-            /* @__PURE__ */ jsxs12("span", { className: "text-muted-foreground", children: [
+            /* @__PURE__ */ jsxs13("span", { className: "text-muted-foreground", children: [
               "(",
-              inr(fee.cgst),
+              inr2(fee.cgst),
               " CGST + ",
-              inr(fee.sgst),
+              inr2(fee.sgst),
               " SGST)"
             ] })
           ] }),
-          /* @__PURE__ */ jsxs12("p", { className: "text-muted-foreground", children: [
-            inr(fee.perDay),
+          /* @__PURE__ */ jsxs13("p", { className: "text-muted-foreground", children: [
+            inr2(fee.perDay),
             "/day, capped at ",
-            inr(fee.cap),
+            inr2(fee.cap),
             fee.capped ? " \u2014 the cap has been reached, so filing later won't add more late fee." : `. The cap is reached on day ${fee.capDay}.`
           ] }),
-          showInterest && taxAmount > 0 && /* @__PURE__ */ jsxs12("p", { children: [
+          showInterest && taxAmount > 0 && /* @__PURE__ */ jsxs13("p", { children: [
             "Interest at 18% a year on ",
-            inr(taxAmount),
+            inr2(taxAmount),
             " for ",
             days,
             " days: ",
-            /* @__PURE__ */ jsx16("strong", { children: inr(int) }),
+            /* @__PURE__ */ jsx17("strong", { children: inr2(int) }),
             ".",
             " ",
             "Total: ",
-            /* @__PURE__ */ jsx16("strong", { children: inr(fee.total + int) }),
+            /* @__PURE__ */ jsx17("strong", { children: inr2(fee.total + int) }),
             "."
           ] })
         ] }) }),
-        /* @__PURE__ */ jsxs12("p", { className: "text-[11px] text-muted-foreground", children: [
+        /* @__PURE__ */ jsxs13("p", { className: "text-[11px] text-muted-foreground", children: [
           "An estimate based on the",
           " ",
-          /* @__PURE__ */ jsx16("a", { href: SOURCES.act, target: "_blank", rel: "noopener noreferrer", className: "underline", children: "CGST Act" }),
+          /* @__PURE__ */ jsx17("a", { href: SOURCES.act, target: "_blank", rel: "noopener noreferrer", className: "underline", children: "CGST Act" }),
           " (sections 47 and 50) and the late fee caps in",
           " ",
-          /* @__PURE__ */ jsx16("a", { href: SOURCES.n19, target: "_blank", rel: "noopener noreferrer", className: "underline", children: "Notification 19/2021" }),
+          /* @__PURE__ */ jsx17("a", { href: SOURCES.n19, target: "_blank", rel: "noopener noreferrer", className: "underline", children: "Notification 19/2021" }),
           " ",
           "(GSTR-3B) and",
           " ",
-          /* @__PURE__ */ jsx16("a", { href: SOURCES.n20, target: "_blank", rel: "noopener noreferrer", className: "underline", children: "Notification 20/2021" }),
+          /* @__PURE__ */ jsx17("a", { href: SOURCES.n20, target: "_blank", rel: "noopener noreferrer", className: "underline", children: "Notification 20/2021" }),
           " ",
           "(GSTR-1), Central Tax. Those notifications state the caps per tax (\u20B9250, \u20B91,000 and \u20B92,500 of CGST, with the same again under SGST); the table below shows the combined totals. The GST portal computes the final amount when you file; check with your CA for anything unusual."
         ] })
       ] }),
-      /* @__PURE__ */ jsxs12("section", { className: "space-y-3 text-sm leading-relaxed", children: [
-        /* @__PURE__ */ jsx16("h2", { className: "text-xl font-bold", children: "GSTR-3B and GSTR-1 late fee: per day and maximum" }),
-        /* @__PURE__ */ jsx16("div", { className: "overflow-x-auto rounded-xl border border-border", children: /* @__PURE__ */ jsxs12("table", { className: "w-full text-sm", children: [
-          /* @__PURE__ */ jsx16("thead", { className: "bg-primary-light/40", children: /* @__PURE__ */ jsxs12("tr", { children: [
-            /* @__PURE__ */ jsx16("th", { className: "text-left px-3 py-2", children: "Return" }),
-            /* @__PURE__ */ jsx16("th", { className: "text-left px-3 py-2", children: "Per day" }),
-            /* @__PURE__ */ jsx16("th", { className: "text-left px-3 py-2", children: "Maximum" })
+      /* @__PURE__ */ jsxs13("section", { className: "space-y-3 text-sm leading-relaxed", children: [
+        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold", children: "GSTR-3B and GSTR-1 late fee: per day and maximum" }),
+        /* @__PURE__ */ jsx17("div", { className: "overflow-x-auto rounded-xl border border-border", children: /* @__PURE__ */ jsxs13("table", { className: "w-full text-sm", children: [
+          /* @__PURE__ */ jsx17("thead", { className: "bg-primary-light/40", children: /* @__PURE__ */ jsxs13("tr", { children: [
+            /* @__PURE__ */ jsx17("th", { className: "text-left px-3 py-2", children: "Return" }),
+            /* @__PURE__ */ jsx17("th", { className: "text-left px-3 py-2", children: "Per day" }),
+            /* @__PURE__ */ jsx17("th", { className: "text-left px-3 py-2", children: "Maximum" })
           ] }) }),
-          /* @__PURE__ */ jsxs12("tbody", { children: [
-            /* @__PURE__ */ jsxs12("tr", { className: "border-t border-border", children: [
-              /* @__PURE__ */ jsx16("td", { className: "px-3 py-2", children: "Nil return (any turnover)" }),
-              /* @__PURE__ */ jsxs12("td", { className: "px-3 py-2", children: [
+          /* @__PURE__ */ jsxs13("tbody", { children: [
+            /* @__PURE__ */ jsxs13("tr", { className: "border-t border-border", children: [
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Nil return (any turnover)" }),
+              /* @__PURE__ */ jsxs13("td", { className: "px-3 py-2", children: [
                 "\u20B9",
                 PER_DAY.nil,
                 " (\u20B910 CGST + \u20B910 SGST)"
               ] }),
-              /* @__PURE__ */ jsxs12("td", { className: "px-3 py-2", children: [
+              /* @__PURE__ */ jsxs13("td", { className: "px-3 py-2", children: [
                 "\u20B9",
                 NIL_CAP
               ] })
             ] }),
-            Object.keys(CAPS).map((s) => /* @__PURE__ */ jsxs12("tr", { className: "border-t border-border", children: [
-              /* @__PURE__ */ jsxs12("td", { className: "px-3 py-2", children: [
+            Object.keys(CAPS).map((s) => /* @__PURE__ */ jsxs13("tr", { className: "border-t border-border", children: [
+              /* @__PURE__ */ jsxs13("td", { className: "px-3 py-2", children: [
                 "With tax, turnover ",
                 SLAB_LABEL[s].toLowerCase()
               ] }),
-              /* @__PURE__ */ jsxs12("td", { className: "px-3 py-2", children: [
+              /* @__PURE__ */ jsxs13("td", { className: "px-3 py-2", children: [
                 "\u20B9",
                 PER_DAY.normal,
                 " (\u20B925 CGST + \u20B925 SGST)"
               ] }),
-              /* @__PURE__ */ jsx16("td", { className: "px-3 py-2", children: inr(CAPS[s]) })
+              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: inr2(CAPS[s]) })
             ] }, s))
           ] })
         ] }) }),
-        /* @__PURE__ */ jsxs12("p", { children: [
+        /* @__PURE__ */ jsxs13("p", { children: [
           "The same rates and caps apply to GSTR-3B and GSTR-1 (",
-          /* @__PURE__ */ jsx16("a", { href: SOURCES.n19, target: "_blank", rel: "noopener noreferrer", className: "underline", children: "Notification 19/2021" }),
+          /* @__PURE__ */ jsx17("a", { href: SOURCES.n19, target: "_blank", rel: "noopener noreferrer", className: "underline", children: "Notification 19/2021" }),
           ",",
           " ",
-          /* @__PURE__ */ jsx16("a", { href: SOURCES.n20, target: "_blank", rel: "noopener noreferrer", className: "underline", children: "Notification 20/2021" }),
+          /* @__PURE__ */ jsx17("a", { href: SOURCES.n20, target: "_blank", rel: "noopener noreferrer", className: "underline", children: "Notification 20/2021" }),
           "). Above \u20B95 crore turnover the notifications set no lower cap, so the CGST Act's own maximum applies. On GSTR-3B, tax paid after the due date also attracts interest at 18% a year on the cash portion (",
-          /* @__PURE__ */ jsx16("a", { href: SOURCES.act, target: "_blank", rel: "noopener noreferrer", className: "underline", children: "CGST Act, section 50" }),
+          /* @__PURE__ */ jsx17("a", { href: SOURCES.act, target: "_blank", rel: "noopener noreferrer", className: "underline", children: "CGST Act, section 50" }),
           "). For penalties beyond late fees, see the",
           " ",
-          /* @__PURE__ */ jsx16(Link7, { to: "/blog/gst-late-fee-penalty-guide/", className: "underline", children: "GST late fee and penalty guide" }),
+          /* @__PURE__ */ jsx17(Link7, { to: "/blog/gst-late-fee-penalty-guide/", className: "underline", children: "GST late fee and penalty guide" }),
           "."
         ] }),
-        /* @__PURE__ */ jsx16("h2", { className: "text-xl font-bold pt-4", children: "How to use the calculator" }),
-        /* @__PURE__ */ jsxs12("ol", { className: "list-decimal pl-5 space-y-1", children: [
-          /* @__PURE__ */ jsx16("li", { children: "Pick the return and the month it covers. The due date fills in for monthly filers." }),
-          /* @__PURE__ */ jsx16("li", { children: "Change the due date if you file quarterly under QRMP or the government extended it." }),
-          /* @__PURE__ */ jsx16("li", { children: "Enter the date you filed, or the date you plan to." }),
-          /* @__PURE__ */ jsx16("li", { children: "Choose last year's turnover. It only changes the maximum, not the daily fee." }),
-          /* @__PURE__ */ jsx16("li", { children: "For a GSTR-3B with tax due, add the tax you paid in cash after the due date to get the interest." })
+        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold pt-4", children: "How to use the calculator" }),
+        /* @__PURE__ */ jsxs13("ol", { className: "list-decimal pl-5 space-y-1", children: [
+          /* @__PURE__ */ jsx17("li", { children: "Pick the return and the month it covers. The due date fills in for monthly filers." }),
+          /* @__PURE__ */ jsx17("li", { children: "Change the due date if you file quarterly under QRMP or the government extended it." }),
+          /* @__PURE__ */ jsx17("li", { children: "Enter the date you filed, or the date you plan to." }),
+          /* @__PURE__ */ jsx17("li", { children: "Choose last year's turnover. It only changes the maximum, not the daily fee." }),
+          /* @__PURE__ */ jsx17("li", { children: "For a GSTR-3B with tax due, add the tax you paid in cash after the due date to get the interest." })
         ] }),
-        /* @__PURE__ */ jsx16("h2", { className: "text-xl font-bold pt-4", children: "How is interest on late GST payment calculated?" }),
-        /* @__PURE__ */ jsx16("p", { children: "Interest = tax paid late in cash \xD7 18% \xD7 days late \xF7 365. It runs on the part you pay in cash, not on the part you settle with input tax credit in the same return. Unlike the late fee, interest has no maximum, so it keeps growing until you pay." }),
-        /* @__PURE__ */ jsxs12("h2", { className: "text-xl font-bold pt-4", children: [
+        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold pt-4", children: "How is interest on late GST payment calculated?" }),
+        /* @__PURE__ */ jsx17("p", { children: "Interest = tax paid late in cash \xD7 18% \xD7 days late \xF7 365. It runs on the part you pay in cash, not on the part you settle with input tax credit in the same return. Unlike the late fee, interest has no maximum, so it keeps growing until you pay." }),
+        /* @__PURE__ */ jsxs13("h2", { className: "text-xl font-bold pt-4", children: [
           "Example: GSTR-3B filed ",
           EXAMPLE.days,
           " days late with ",
-          inr(EXAMPLE.tax),
+          inr2(EXAMPLE.tax),
           " tax"
         ] }),
-        /* @__PURE__ */ jsxs12("p", { children: [
+        /* @__PURE__ */ jsxs13("p", { children: [
           "A shop with turnover under \u20B91.5 crore files GSTR-3B ",
           EXAMPLE.days,
           " days late and pays ",
-          inr(EXAMPLE.tax),
+          inr2(EXAMPLE.tax),
           " in cash on that day."
         ] }),
-        /* @__PURE__ */ jsxs12("ul", { className: "list-disc pl-5 space-y-1", children: [
-          /* @__PURE__ */ jsxs12("li", { children: [
+        /* @__PURE__ */ jsxs13("ul", { className: "list-disc pl-5 space-y-1", children: [
+          /* @__PURE__ */ jsxs13("li", { children: [
             "Late fee: ",
             EXAMPLE.days,
             " \xD7 ",
-            inr(PER_DAY.normal),
+            inr2(PER_DAY.normal),
             " = ",
-            inr(exampleFee.total),
+            inr2(exampleFee.total),
             " (",
-            inr(exampleFee.cgst),
+            inr2(exampleFee.cgst),
             " CGST +",
             " ",
-            inr(exampleFee.sgst),
+            inr2(exampleFee.sgst),
             " SGST)"
           ] }),
-          /* @__PURE__ */ jsxs12("li", { children: [
+          /* @__PURE__ */ jsxs13("li", { children: [
             "Interest: ",
-            inr(EXAMPLE.tax),
+            inr2(EXAMPLE.tax),
             " \xD7 18% \xD7 ",
             EXAMPLE.days,
             " \xF7 365 = ",
-            inr(exampleInterest)
+            inr2(exampleInterest)
           ] }),
-          /* @__PURE__ */ jsxs12("li", { children: [
+          /* @__PURE__ */ jsxs13("li", { children: [
             "Total extra cost: ",
-            /* @__PURE__ */ jsx16("strong", { children: inr(exampleFee.total + exampleInterest) })
+            /* @__PURE__ */ jsx17("strong", { children: inr2(exampleFee.total + exampleInterest) })
           ] })
         ] }),
-        /* @__PURE__ */ jsx16("h2", { className: "text-xl font-bold pt-4", children: "When does the late fee stop growing?" }),
-        /* @__PURE__ */ jsx16("p", { children: "The fee stops at the cap. These are the days it takes to get there, worked out from the rates above. Interest carries on after that." }),
-        /* @__PURE__ */ jsx16("div", { className: "overflow-x-auto rounded-xl border border-border", children: /* @__PURE__ */ jsxs12("table", { className: "w-full text-sm", children: [
-          /* @__PURE__ */ jsx16("thead", { className: "bg-primary-light/40", children: /* @__PURE__ */ jsxs12("tr", { children: [
-            /* @__PURE__ */ jsx16("th", { className: "text-left px-3 py-2", children: "Return" }),
-            /* @__PURE__ */ jsx16("th", { className: "text-left px-3 py-2", children: "After 10 days" }),
-            /* @__PURE__ */ jsx16("th", { className: "text-left px-3 py-2", children: "After 30 days" }),
-            /* @__PURE__ */ jsx16("th", { className: "text-left px-3 py-2", children: "Cap reached on" })
+        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold pt-4", children: "When does the late fee stop growing?" }),
+        /* @__PURE__ */ jsx17("p", { children: "The fee stops at the cap. These are the days it takes to get there, worked out from the rates above. Interest carries on after that." }),
+        /* @__PURE__ */ jsx17("div", { className: "overflow-x-auto rounded-xl border border-border", children: /* @__PURE__ */ jsxs13("table", { className: "w-full text-sm", children: [
+          /* @__PURE__ */ jsx17("thead", { className: "bg-primary-light/40", children: /* @__PURE__ */ jsxs13("tr", { children: [
+            /* @__PURE__ */ jsx17("th", { className: "text-left px-3 py-2", children: "Return" }),
+            /* @__PURE__ */ jsx17("th", { className: "text-left px-3 py-2", children: "After 10 days" }),
+            /* @__PURE__ */ jsx17("th", { className: "text-left px-3 py-2", children: "After 30 days" }),
+            /* @__PURE__ */ jsx17("th", { className: "text-left px-3 py-2", children: "Cap reached on" })
           ] }) }),
-          /* @__PURE__ */ jsx16("tbody", { children: CAP_ROWS.map(({ name, nil: isNil, slab: s }) => /* @__PURE__ */ jsxs12("tr", { className: "border-t border-border", children: [
-            /* @__PURE__ */ jsx16("td", { className: "px-3 py-2", children: name }),
-            /* @__PURE__ */ jsx16("td", { className: "px-3 py-2", children: inr(lateFee(10, isNil, s).total) }),
-            /* @__PURE__ */ jsx16("td", { className: "px-3 py-2", children: inr(lateFee(30, isNil, s).total) }),
-            /* @__PURE__ */ jsxs12("td", { className: "px-3 py-2", children: [
+          /* @__PURE__ */ jsx17("tbody", { children: CAP_ROWS.map(({ name, nil: isNil, slab: s }) => /* @__PURE__ */ jsxs13("tr", { className: "border-t border-border", children: [
+            /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: name }),
+            /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: inr2(lateFee(10, isNil, s).total) }),
+            /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: inr2(lateFee(30, isNil, s).total) }),
+            /* @__PURE__ */ jsxs13("td", { className: "px-3 py-2", children: [
               "Day ",
               lateFee(1, isNil, s).capDay,
               " (",
-              inr(lateFee(1, isNil, s).cap),
+              inr2(lateFee(1, isNil, s).cap),
               ")"
             ] })
           ] }, name)) })
         ] }) }),
-        /* @__PURE__ */ jsx16("h2", { className: "text-xl font-bold pt-4", children: "Questions" }),
-        FAQ.map((f) => /* @__PURE__ */ jsxs12("div", { children: [
-          /* @__PURE__ */ jsx16("p", { className: "font-semibold", children: f.question }),
-          /* @__PURE__ */ jsx16("p", { className: "text-muted-foreground", children: f.answer })
+        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold pt-4", children: "Questions" }),
+        FAQ.map((f) => /* @__PURE__ */ jsxs13("div", { children: [
+          /* @__PURE__ */ jsx17("p", { className: "font-semibold", children: f.question }),
+          /* @__PURE__ */ jsx17("p", { className: "text-muted-foreground", children: f.answer })
         ] }, f.question))
       ] })
     ] }),
-    /* @__PURE__ */ jsx16(SiteFooter_default, {})
+    /* @__PURE__ */ jsx17(SiteFooter_default, {})
   ] });
 };
 var LateFeeCalculator_default = LateFeeCalculator;
 
 // src/pages/InterestCalculator.tsx
-import { useEffect as useEffect10, useState as useState7 } from "react";
+import { useEffect as useEffect10, useState as useState8 } from "react";
 import { Link as Link8 } from "react-router-dom";
 
 // src/lib/gst-interest.ts
@@ -7586,7 +7787,7 @@ var flatInterest = (amount, from, to) => {
 };
 
 // src/pages/InterestCalculator.tsx
-import { Fragment as Fragment3, jsx as jsx17, jsxs as jsxs13 } from "react/jsx-runtime";
+import { Fragment as Fragment4, jsx as jsx18, jsxs as jsxs14 } from "react/jsx-runtime";
 var SRC = {
   act: "https://www.vertarilegal.com/commentary/central-goods-and-services-tax-act/section-50/",
   circular: "https://www.gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-192.pdf",
@@ -7608,8 +7809,8 @@ var FAQ2 = [
     answer: "It is 18%. The Act allows up to 24%, and 24% was the first notified rate, but the Finance Act 2022 changed it to 18% with effect from 1 July 2017. It applies only to credit you both claimed wrongly and used."
   }
 ];
-var inr2 = (n) => "\u20B9" + Math.round(n).toLocaleString("en-IN");
-var num = (s) => Number(s.replace(/[^0-9.]/g, "")) || 0;
+var inr3 = (n) => "\u20B9" + Math.round(n).toLocaleString("en-IN");
+var num2 = (s) => Number(s.replace(/[^0-9.]/g, "")) || 0;
 var iso = (d) => d.toISOString().slice(0, 10);
 var lastDueDate = () => {
   const d = /* @__PURE__ */ new Date();
@@ -7631,235 +7832,235 @@ var InterestCalculator = () => {
     setWebApplicationSchema({ name: "GST Interest Calculator", description: DESCRIPTION2 });
     setFAQPageSchema(FAQ2);
   }, []);
-  const [kind, setKind] = useState7("late-return");
-  const [tax, setTax] = useState7("");
-  const [itc, setItc] = useState7("");
-  const [ledger, setLedger] = useState7("");
-  const [from, setFrom] = useState7(lastDueDate());
-  const [to, setTo] = useState7(iso(/* @__PURE__ */ new Date()));
-  const late = lateReturnInterest(num(tax), num(itc), num(ledger), from, to);
-  const flat = flatInterest(num(tax), from, to);
+  const [kind, setKind] = useState8("late-return");
+  const [tax, setTax] = useState8("");
+  const [itc, setItc] = useState8("");
+  const [ledger, setLedger] = useState8("");
+  const [from, setFrom] = useState8(lastDueDate());
+  const [to, setTo] = useState8(iso(/* @__PURE__ */ new Date()));
+  const late = lateReturnInterest(num2(tax), num2(itc), num2(ledger), from, to);
+  const flat = flatInterest(num2(tax), from, to);
   const r = kind === "late-return" ? late : flat;
   const saved = late.withoutLedgerRule - late.interest;
   const field = "w-full rounded-lg border border-border bg-background px-3 py-2 text-sm";
   const label = "block text-xs font-semibold text-muted-foreground mb-1";
   const fromLabel = { "late-return": "GSTR-3B due date", "missed-tax": "Date the tax was due", "wrong-itc": "Date the credit was used" }[kind];
   const toLabel = { "late-return": "Date you filed", "missed-tax": "Date you paid it", "wrong-itc": "Date you reversed or paid it" }[kind];
-  return /* @__PURE__ */ jsxs13("div", { className: "min-h-screen bg-background", children: [
-    /* @__PURE__ */ jsx17(SiteHeader_default, { active: "home" }),
-    /* @__PURE__ */ jsxs13("main", { className: "max-w-3xl mx-auto px-6 sm:px-8 py-10", children: [
-      /* @__PURE__ */ jsx17("h1", { className: "text-3xl sm:text-4xl font-bold tracking-tight", children: "GST interest calculator" }),
-      /* @__PURE__ */ jsx17("p", { className: "mt-3 text-base leading-relaxed max-w-2xl", children: "Interest under GST is 18% a year, counted by the day. What changes is the amount it runs on. Pick what happened and the calculator uses the right amount." }),
-      /* @__PURE__ */ jsxs13("fieldset", { className: "mt-8 grid sm:grid-cols-3 gap-3", children: [
-        /* @__PURE__ */ jsx17("legend", { className: "sr-only", children: "What happened" }),
-        CASES.map((c) => /* @__PURE__ */ jsxs13(
+  return /* @__PURE__ */ jsxs14("div", { className: "min-h-screen bg-background", children: [
+    /* @__PURE__ */ jsx18(SiteHeader_default, { active: "home" }),
+    /* @__PURE__ */ jsxs14("main", { className: "max-w-3xl mx-auto px-6 sm:px-8 py-10", children: [
+      /* @__PURE__ */ jsx18("h1", { className: "text-3xl sm:text-4xl font-bold tracking-tight", children: "GST interest calculator" }),
+      /* @__PURE__ */ jsx18("p", { className: "mt-3 text-base leading-relaxed max-w-2xl", children: "Interest under GST is 18% a year, counted by the day. What changes is the amount it runs on. Pick what happened and the calculator uses the right amount." }),
+      /* @__PURE__ */ jsxs14("fieldset", { className: "mt-8 grid sm:grid-cols-3 gap-3", children: [
+        /* @__PURE__ */ jsx18("legend", { className: "sr-only", children: "What happened" }),
+        CASES.map((c) => /* @__PURE__ */ jsxs14(
           "label",
           {
             className: `cursor-pointer rounded-xl border p-4 text-sm ${kind === c.id ? "border-primary bg-primary-light/40" : "border-border bg-card"}`,
             children: [
-              /* @__PURE__ */ jsx17("input", { type: "radio", name: "gi-case", className: "sr-only", checked: kind === c.id, onChange: () => setKind(c.id) }),
-              /* @__PURE__ */ jsx17("span", { className: "block font-semibold", children: c.label }),
-              /* @__PURE__ */ jsx17("span", { className: "block text-muted-foreground mt-1", children: c.hint })
+              /* @__PURE__ */ jsx18("input", { type: "radio", name: "gi-case", className: "sr-only", checked: kind === c.id, onChange: () => setKind(c.id) }),
+              /* @__PURE__ */ jsx18("span", { className: "block font-semibold", children: c.label }),
+              /* @__PURE__ */ jsx18("span", { className: "block text-muted-foreground mt-1", children: c.hint })
             ]
           },
           c.id
         ))
       ] }),
-      /* @__PURE__ */ jsxs13("div", { className: "mt-5 grid sm:grid-cols-2 gap-4", children: [
-        /* @__PURE__ */ jsxs13("div", { children: [
-          /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "gi-tax", children: kind === "late-return" ? "Total tax for the month (\u20B9)" : kind === "missed-tax" ? "Tax left out (\u20B9)" : "Credit wrongly used (\u20B9)" }),
-          /* @__PURE__ */ jsx17("input", { id: "gi-tax", inputMode: "decimal", className: field, placeholder: "e.g. 200000", value: tax, onChange: (e) => setTax(e.target.value) })
+      /* @__PURE__ */ jsxs14("div", { className: "mt-5 grid sm:grid-cols-2 gap-4", children: [
+        /* @__PURE__ */ jsxs14("div", { children: [
+          /* @__PURE__ */ jsx18("label", { className: label, htmlFor: "gi-tax", children: kind === "late-return" ? "Total tax for the month (\u20B9)" : kind === "missed-tax" ? "Tax left out (\u20B9)" : "Credit wrongly used (\u20B9)" }),
+          /* @__PURE__ */ jsx18("input", { id: "gi-tax", inputMode: "decimal", className: field, placeholder: "e.g. 200000", value: tax, onChange: (e) => setTax(e.target.value) })
         ] }),
-        kind === "late-return" && /* @__PURE__ */ jsxs13(Fragment3, { children: [
-          /* @__PURE__ */ jsxs13("div", { children: [
-            /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "gi-itc", children: "Paid with input tax credit (\u20B9)" }),
-            /* @__PURE__ */ jsx17("input", { id: "gi-itc", inputMode: "decimal", className: field, placeholder: "0", value: itc, onChange: (e) => setItc(e.target.value) })
+        kind === "late-return" && /* @__PURE__ */ jsxs14(Fragment4, { children: [
+          /* @__PURE__ */ jsxs14("div", { children: [
+            /* @__PURE__ */ jsx18("label", { className: label, htmlFor: "gi-itc", children: "Paid with input tax credit (\u20B9)" }),
+            /* @__PURE__ */ jsx18("input", { id: "gi-itc", inputMode: "decimal", className: field, placeholder: "0", value: itc, onChange: (e) => setItc(e.target.value) })
           ] }),
-          /* @__PURE__ */ jsxs13("div", { className: "sm:col-span-2", children: [
-            /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "gi-ledger", children: "Already in your cash ledger on the due date, and left there (\u20B9)" }),
-            /* @__PURE__ */ jsx17("input", { id: "gi-ledger", inputMode: "decimal", className: field, placeholder: "0", value: ledger, onChange: (e) => setLedger(e.target.value) })
+          /* @__PURE__ */ jsxs14("div", { className: "sm:col-span-2", children: [
+            /* @__PURE__ */ jsx18("label", { className: label, htmlFor: "gi-ledger", children: "Already in your cash ledger on the due date, and left there (\u20B9)" }),
+            /* @__PURE__ */ jsx18("input", { id: "gi-ledger", inputMode: "decimal", className: field, placeholder: "0", value: ledger, onChange: (e) => setLedger(e.target.value) })
           ] })
         ] }),
-        /* @__PURE__ */ jsxs13("div", { children: [
-          /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "gi-from", children: fromLabel }),
-          /* @__PURE__ */ jsx17("input", { id: "gi-from", type: "date", className: field, value: from, onChange: (e) => setFrom(e.target.value) })
+        /* @__PURE__ */ jsxs14("div", { children: [
+          /* @__PURE__ */ jsx18("label", { className: label, htmlFor: "gi-from", children: fromLabel }),
+          /* @__PURE__ */ jsx18("input", { id: "gi-from", type: "date", className: field, value: from, onChange: (e) => setFrom(e.target.value) })
         ] }),
-        /* @__PURE__ */ jsxs13("div", { children: [
-          /* @__PURE__ */ jsx17("label", { className: label, htmlFor: "gi-to", children: toLabel }),
-          /* @__PURE__ */ jsx17("input", { id: "gi-to", type: "date", className: field, value: to, onChange: (e) => setTo(e.target.value) })
+        /* @__PURE__ */ jsxs14("div", { children: [
+          /* @__PURE__ */ jsx18("label", { className: label, htmlFor: "gi-to", children: toLabel }),
+          /* @__PURE__ */ jsx18("input", { id: "gi-to", type: "date", className: field, value: to, onChange: (e) => setTo(e.target.value) })
         ] })
       ] }),
-      /* @__PURE__ */ jsxs13("div", { className: "mt-5 rounded-xl bg-primary-dark text-primary-foreground p-6", "aria-live": "polite", children: [
-        /* @__PURE__ */ jsx17("p", { className: "text-sm text-primary-mid", children: "Interest to pay" }),
-        /* @__PURE__ */ jsx17("p", { className: "text-3xl font-bold", children: inr2(r.interest) }),
-        /* @__PURE__ */ jsxs13("p", { className: "text-sm mt-1", children: [
-          inr2(r.base),
+      /* @__PURE__ */ jsxs14("div", { className: "mt-5 rounded-xl bg-primary-dark text-primary-foreground p-6", "aria-live": "polite", children: [
+        /* @__PURE__ */ jsx18("p", { className: "text-sm text-primary-mid", children: "Interest to pay" }),
+        /* @__PURE__ */ jsx18("p", { className: "text-3xl font-bold", children: inr3(r.interest) }),
+        /* @__PURE__ */ jsxs14("p", { className: "text-sm mt-1", children: [
+          inr3(r.base),
           " \xD7 18% \xD7 ",
           r.days,
           " day",
           r.days === 1 ? "" : "s",
           " \xF7 365"
         ] }),
-        kind === "late-return" && saved > 0 && /* @__PURE__ */ jsxs13("p", { className: "text-sm mt-2", children: [
+        kind === "late-return" && saved > 0 && /* @__PURE__ */ jsxs14("p", { className: "text-sm mt-2", children: [
           "The cash already in your ledger saves you ",
-          inr2(saved),
+          inr3(saved),
           "."
         ] })
       ] }),
-      /* @__PURE__ */ jsxs13("article", { className: "mt-10 space-y-4 text-[15px] leading-relaxed", children: [
-        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold", children: "Which amount does the 18% run on?" }),
-        /* @__PURE__ */ jsx17("div", { className: "overflow-x-auto rounded-xl border border-border", children: /* @__PURE__ */ jsxs13("table", { className: "w-full text-sm", children: [
-          /* @__PURE__ */ jsx17("thead", { className: "bg-primary-light/40", children: /* @__PURE__ */ jsxs13("tr", { children: [
-            /* @__PURE__ */ jsx17("th", { className: "text-left px-3 py-2", children: "What happened" }),
-            /* @__PURE__ */ jsx17("th", { className: "text-left px-3 py-2", children: "Interest runs on" }),
-            /* @__PURE__ */ jsx17("th", { className: "text-left px-3 py-2", children: "Counted from" })
+      /* @__PURE__ */ jsxs14("article", { className: "mt-10 space-y-4 text-[15px] leading-relaxed", children: [
+        /* @__PURE__ */ jsx18("h2", { className: "text-xl font-bold", children: "Which amount does the 18% run on?" }),
+        /* @__PURE__ */ jsx18("div", { className: "overflow-x-auto rounded-xl border border-border", children: /* @__PURE__ */ jsxs14("table", { className: "w-full text-sm", children: [
+          /* @__PURE__ */ jsx18("thead", { className: "bg-primary-light/40", children: /* @__PURE__ */ jsxs14("tr", { children: [
+            /* @__PURE__ */ jsx18("th", { className: "text-left px-3 py-2", children: "What happened" }),
+            /* @__PURE__ */ jsx18("th", { className: "text-left px-3 py-2", children: "Interest runs on" }),
+            /* @__PURE__ */ jsx18("th", { className: "text-left px-3 py-2", children: "Counted from" })
           ] }) }),
-          /* @__PURE__ */ jsxs13("tbody", { children: [
-            /* @__PURE__ */ jsxs13("tr", { className: "border-t border-border", children: [
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Sales were in the return, but it was late" }),
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Cash part, minus cash in the ledger by the due date" }),
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Day after the due date" })
+          /* @__PURE__ */ jsxs14("tbody", { children: [
+            /* @__PURE__ */ jsxs14("tr", { className: "border-t border-border", children: [
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "Sales were in the return, but it was late" }),
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "Cash part, minus cash in the ledger by the due date" }),
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "Day after the due date" })
             ] }),
-            /* @__PURE__ */ jsxs13("tr", { className: "border-t border-border", children: [
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Late return, filed after proceedings began" }),
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "The whole tax" }),
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Day after the due date" })
+            /* @__PURE__ */ jsxs14("tr", { className: "border-t border-border", children: [
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "Late return, filed after proceedings began" }),
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "The whole tax" }),
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "Day after the due date" })
             ] }),
-            /* @__PURE__ */ jsxs13("tr", { className: "border-t border-border", children: [
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Tax missed and paid in a later month" }),
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "The whole missed amount" }),
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Day after it was first due" })
+            /* @__PURE__ */ jsxs14("tr", { className: "border-t border-border", children: [
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "Tax missed and paid in a later month" }),
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "The whole missed amount" }),
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "Day after it was first due" })
             ] }),
-            /* @__PURE__ */ jsxs13("tr", { className: "border-t border-border", children: [
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Wrong credit, claimed and used" }),
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "The credit used" }),
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "The date it was used" })
+            /* @__PURE__ */ jsxs14("tr", { className: "border-t border-border", children: [
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "Wrong credit, claimed and used" }),
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "The credit used" }),
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "The date it was used" })
             ] }),
-            /* @__PURE__ */ jsxs13("tr", { className: "border-t border-border", children: [
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Wrong credit, claimed but never used" }),
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "Nothing" }),
-              /* @__PURE__ */ jsx17("td", { className: "px-3 py-2", children: "No interest" })
+            /* @__PURE__ */ jsxs14("tr", { className: "border-t border-border", children: [
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "Wrong credit, claimed but never used" }),
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "Nothing" }),
+              /* @__PURE__ */ jsx18("td", { className: "px-3 py-2", children: "No interest" })
             ] })
           ] })
         ] }) }),
-        /* @__PURE__ */ jsxs13("p", { children: [
+        /* @__PURE__ */ jsxs14("p", { children: [
           "The rules sit in section 50 of the CGST Act and rule 88B of the CGST Rules. You can read",
           " ",
-          /* @__PURE__ */ jsx17("a", { className: "underline", href: SRC.act, target: "_blank", rel: "noopener noreferrer", children: "section 50 with its amendments and court cases" }),
+          /* @__PURE__ */ jsx18("a", { className: "underline", href: SRC.act, target: "_blank", rel: "noopener noreferrer", children: "section 50 with its amendments and court cases" }),
           "."
         ] }),
-        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold pt-3", children: "Paid the challan on time, filed the return late?" }),
-        /* @__PURE__ */ jsx17("p", { children: "This is the case that gets overcharged. In December 2026 the Delhi High Court looked at a demand for \u20B972,19,331 of interest on returns from July 2017 to October 2018. The money had been sitting in the business's cash ledger before the returns were filed." }),
-        /* @__PURE__ */ jsxs13("p", { children: [
+        /* @__PURE__ */ jsx18("h2", { className: "text-xl font-bold pt-3", children: "Paid the challan on time, filed the return late?" }),
+        /* @__PURE__ */ jsx18("p", { children: "This is the case that gets overcharged. In December 2026 the Delhi High Court looked at a demand for \u20B972,19,331 of interest on returns from July 2017 to October 2018. The money had been sitting in the business's cash ledger before the returns were filed." }),
+        /* @__PURE__ */ jsxs14("p", { children: [
           "The court held that no interest is due on cash that reached the ledger by the due date and stayed there until it was used. It also said the 2024 rule that spells this out covers earlier years too (",
-          /* @__PURE__ */ jsx17("a", { className: "underline", href: SRC.delhi, target: "_blank", rel: "noopener noreferrer", children: "Parmanand and Sons v. Union of India, 4 December 2026" }),
+          /* @__PURE__ */ jsx18("a", { className: "underline", href: SRC.delhi, target: "_blank", rel: "noopener noreferrer", children: "Parmanand and Sons v. Union of India, 4 December 2026" }),
           "). High Courts have differed on those earlier years, so if your demand is for a period before July 2024, show your CA the ruling."
         ] }),
-        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold pt-3", children: "A worked example with all three numbers" }),
-        /* @__PURE__ */ jsxs13("p", { children: [
+        /* @__PURE__ */ jsx18("h2", { className: "text-xl font-bold pt-3", children: "A worked example with all three numbers" }),
+        /* @__PURE__ */ jsxs14("p", { children: [
           "Tax for September is ",
-          inr2(EX.tax),
+          inr3(EX.tax),
           ". Credit covers ",
-          inr2(EX.itc),
+          inr3(EX.itc),
           ", leaving ",
-          inr2(ex.cash),
+          inr3(ex.cash),
           " in cash. The owner put",
           " ",
-          inr2(EX.ledger),
+          inr3(EX.ledger),
           " in the cash ledger on 18 October, two days before the due date, and filed on 19 November with the rest."
         ] }),
-        /* @__PURE__ */ jsxs13("ul", { className: "list-disc pl-5 space-y-1", children: [
-          /* @__PURE__ */ jsxs13("li", { children: [
+        /* @__PURE__ */ jsxs14("ul", { className: "list-disc pl-5 space-y-1", children: [
+          /* @__PURE__ */ jsxs14("li", { children: [
             "Interest on the full tax would be ",
-            inr2(flatInterest(EX.tax, EX.due, EX.filed).interest),
+            inr3(flatInterest(EX.tax, EX.due, EX.filed).interest),
             ". That is the wrong way."
           ] }),
-          /* @__PURE__ */ jsxs13("li", { children: [
+          /* @__PURE__ */ jsxs14("li", { children: [
             "On the cash part it would be ",
-            inr2(ex.withoutLedgerRule),
+            inr3(ex.withoutLedgerRule),
             "."
           ] }),
-          /* @__PURE__ */ jsxs13("li", { children: [
+          /* @__PURE__ */ jsxs14("li", { children: [
             "With the ledger money left out, it is ",
-            /* @__PURE__ */ jsx17("strong", { children: inr2(ex.interest) }),
+            /* @__PURE__ */ jsx18("strong", { children: inr3(ex.interest) }),
             ": ",
-            inr2(ex.base),
+            inr3(ex.base),
             " for ",
             ex.days,
             " days."
           ] })
         ] }),
-        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold pt-3", children: 'When is wrong ITC treated as "used"?' }),
-        /* @__PURE__ */ jsxs13("p", { children: [
+        /* @__PURE__ */ jsx18("h2", { className: "text-xl font-bold pt-3", children: 'When is wrong ITC treated as "used"?' }),
+        /* @__PURE__ */ jsxs14("p", { children: [
           "When your credit balance drops below the wrong amount. Say you claimed \u20B940,000 by mistake. If the total of your IGST, CGST and SGST credit never fell under \u20B940,000 before you reversed it, you never used it, and no interest is due. CBIC explains this for IGST credit in",
           " ",
-          /* @__PURE__ */ jsx17("a", { className: "underline", href: SRC.circular, target: "_blank", rel: "noopener noreferrer", children: "Circular 192/04/2023" }),
+          /* @__PURE__ */ jsx18("a", { className: "underline", href: SRC.circular, target: "_blank", rel: "noopener noreferrer", children: "Circular 192/04/2023" }),
           "."
         ] }),
-        /* @__PURE__ */ jsx17("h2", { className: "text-xl font-bold pt-3", children: "Common questions" }),
-        FAQ2.map((f) => /* @__PURE__ */ jsxs13("div", { children: [
-          /* @__PURE__ */ jsx17("h3", { className: "font-semibold", children: f.question }),
-          /* @__PURE__ */ jsx17("p", { children: f.answer })
+        /* @__PURE__ */ jsx18("h2", { className: "text-xl font-bold pt-3", children: "Common questions" }),
+        FAQ2.map((f) => /* @__PURE__ */ jsxs14("div", { children: [
+          /* @__PURE__ */ jsx18("h3", { className: "font-semibold", children: f.question }),
+          /* @__PURE__ */ jsx18("p", { children: f.answer })
         ] }, f.question)),
-        /* @__PURE__ */ jsxs13("p", { children: [
+        /* @__PURE__ */ jsxs14("p", { children: [
           "A late GSTR-3B usually brings a daily fee as well. The",
           " ",
-          /* @__PURE__ */ jsx17(Link8, { to: "/gst-late-fee-calculator/", className: "underline", children: "late fee calculator" }),
+          /* @__PURE__ */ jsx18(Link8, { to: "/gst-late-fee-calculator/", className: "underline", children: "late fee calculator" }),
           " covers that part, with the caps by turnover."
         ] }),
-        /* @__PURE__ */ jsx17("p", { className: "text-sm text-muted-foreground", children: "This is an estimate, not tax advice. The government has set lower rates for some past periods, and the GST portal works out the final figure." })
+        /* @__PURE__ */ jsx18("p", { className: "text-sm text-muted-foreground", children: "This is an estimate, not tax advice. The government has set lower rates for some past periods, and the GST portal works out the final figure." })
       ] })
     ] }),
-    /* @__PURE__ */ jsx17(SiteFooter_default, {})
+    /* @__PURE__ */ jsx18(SiteFooter_default, {})
   ] });
 };
 var InterestCalculator_default = InterestCalculator;
 
 // src/App.tsx
-import { jsx as jsx18, jsxs as jsxs14 } from "react/jsx-runtime";
+import { jsx as jsx19, jsxs as jsxs15 } from "react/jsx-runtime";
 function TrailingSlashRedirect() {
   const location = useLocation2();
   const { pathname, search, hash } = location;
   if (pathname !== "/" && !pathname.endsWith("/") && !/\.[a-zA-Z0-9]+$/.test(pathname)) {
-    return /* @__PURE__ */ jsx18(Navigate, { to: pathname + "/" + search + hash, replace: true });
+    return /* @__PURE__ */ jsx19(Navigate, { to: pathname + "/" + search + hash, replace: true });
   }
   return null;
 }
 var queryClient = new QueryClient();
-var AppRoutes = () => /* @__PURE__ */ jsxs14(Routes, { children: [
-  /* @__PURE__ */ jsx18(Route, { path: "/", element: /* @__PURE__ */ jsx18(Index_default, {}) }),
-  /* @__PURE__ */ jsx18(Route, { path: "/blog", element: /* @__PURE__ */ jsx18(Blog_default, {}) }),
-  /* @__PURE__ */ jsx18(Route, { path: "/blog/", element: /* @__PURE__ */ jsx18(Blog_default, {}) }),
-  /* @__PURE__ */ jsx18(Route, { path: "/blog/:slug", element: /* @__PURE__ */ jsx18(BlogPost_default, {}) }),
-  /* @__PURE__ */ jsx18(Route, { path: "/blog/:slug/", element: /* @__PURE__ */ jsx18(BlogPost_default, {}) }),
-  /* @__PURE__ */ jsx18(Route, { path: "/privacy", element: /* @__PURE__ */ jsx18(Privacy_default, {}) }),
-  /* @__PURE__ */ jsx18(Route, { path: "/privacy/", element: /* @__PURE__ */ jsx18(Privacy_default, {}) }),
-  /* @__PURE__ */ jsx18(Route, { path: "/gst-late-fee-calculator", element: /* @__PURE__ */ jsx18(LateFeeCalculator_default, {}) }),
-  /* @__PURE__ */ jsx18(Route, { path: "/gst-late-fee-calculator/", element: /* @__PURE__ */ jsx18(LateFeeCalculator_default, {}) }),
-  /* @__PURE__ */ jsx18(Route, { path: "/gst-interest-calculator", element: /* @__PURE__ */ jsx18(InterestCalculator_default, {}) }),
-  /* @__PURE__ */ jsx18(Route, { path: "/gst-interest-calculator/", element: /* @__PURE__ */ jsx18(InterestCalculator_default, {}) }),
-  /* @__PURE__ */ jsx18(Route, { path: "*", element: /* @__PURE__ */ jsx18(NotFound_default, {}) })
+var AppRoutes = () => /* @__PURE__ */ jsxs15(Routes, { children: [
+  /* @__PURE__ */ jsx19(Route, { path: "/", element: /* @__PURE__ */ jsx19(Index_default, {}) }),
+  /* @__PURE__ */ jsx19(Route, { path: "/blog", element: /* @__PURE__ */ jsx19(Blog_default, {}) }),
+  /* @__PURE__ */ jsx19(Route, { path: "/blog/", element: /* @__PURE__ */ jsx19(Blog_default, {}) }),
+  /* @__PURE__ */ jsx19(Route, { path: "/blog/:slug", element: /* @__PURE__ */ jsx19(BlogPost_default, {}) }),
+  /* @__PURE__ */ jsx19(Route, { path: "/blog/:slug/", element: /* @__PURE__ */ jsx19(BlogPost_default, {}) }),
+  /* @__PURE__ */ jsx19(Route, { path: "/privacy", element: /* @__PURE__ */ jsx19(Privacy_default, {}) }),
+  /* @__PURE__ */ jsx19(Route, { path: "/privacy/", element: /* @__PURE__ */ jsx19(Privacy_default, {}) }),
+  /* @__PURE__ */ jsx19(Route, { path: "/gst-late-fee-calculator", element: /* @__PURE__ */ jsx19(LateFeeCalculator_default, {}) }),
+  /* @__PURE__ */ jsx19(Route, { path: "/gst-late-fee-calculator/", element: /* @__PURE__ */ jsx19(LateFeeCalculator_default, {}) }),
+  /* @__PURE__ */ jsx19(Route, { path: "/gst-interest-calculator", element: /* @__PURE__ */ jsx19(InterestCalculator_default, {}) }),
+  /* @__PURE__ */ jsx19(Route, { path: "/gst-interest-calculator/", element: /* @__PURE__ */ jsx19(InterestCalculator_default, {}) }),
+  /* @__PURE__ */ jsx19(Route, { path: "*", element: /* @__PURE__ */ jsx19(NotFound_default, {}) })
 ] });
-var App = ({ location } = {}) => /* @__PURE__ */ jsx18(QueryClientProvider, { client: queryClient, children: /* @__PURE__ */ jsxs14(TooltipProvider, { children: [
-  /* @__PURE__ */ jsx18(Toaster2, {}),
-  /* @__PURE__ */ jsx18(Toaster, {}),
+var App = ({ location } = {}) => /* @__PURE__ */ jsx19(QueryClientProvider, { client: queryClient, children: /* @__PURE__ */ jsxs15(TooltipProvider, { children: [
+  /* @__PURE__ */ jsx19(Toaster2, {}),
+  /* @__PURE__ */ jsx19(Toaster, {}),
   location ? (
     // SSR prerender — StaticRouter, no TrailingSlashRedirect needed
-    /* @__PURE__ */ jsx18(StaticRouter, { location, children: /* @__PURE__ */ jsx18(AppRoutes, {}) })
+    /* @__PURE__ */ jsx19(StaticRouter, { location, children: /* @__PURE__ */ jsx19(AppRoutes, {}) })
   ) : (
     // Client — BrowserRouter with trailing slash enforcer
-    /* @__PURE__ */ jsxs14(BrowserRouter, { children: [
-      /* @__PURE__ */ jsx18(TrailingSlashRedirect, {}),
-      /* @__PURE__ */ jsx18(AppRoutes, {})
+    /* @__PURE__ */ jsxs15(BrowserRouter, { children: [
+      /* @__PURE__ */ jsx19(TrailingSlashRedirect, {}),
+      /* @__PURE__ */ jsx19(AppRoutes, {})
     ] })
   )
 ] }) });
 var App_default = App;
 
 // src/entry-server.tsx
-import { jsx as jsx19 } from "react/jsx-runtime";
+import { jsx as jsx20 } from "react/jsx-runtime";
 var render = (url) => {
-  return renderToString(/* @__PURE__ */ jsx19(App_default, { location: url }));
+  return renderToString(/* @__PURE__ */ jsx20(App_default, { location: url }));
 };
 export {
   render

@@ -7,6 +7,7 @@
 - https://gstcalculator.me/: Free GST calculator — add GST or remove GST (reverse), choose intra-state (CGST+SGST) or inter-state (IGST), instant breakdown.
 - https://gstcalculator.me/gst-late-fee-calculator/: GST late fee and interest calculator for late GSTR-3B and GSTR-1 — ₹50/day (₹20 for nil returns), capped by turnover, split into CGST and SGST, plus 18% interest on tax paid late.
 - https://gstcalculator.me/gst-interest-calculator/: GST interest calculator (section 50, rule 88B) for a late GSTR-3B, tax left out and paid later, or wrongly used input tax credit. 18% a year; leaves out cash already in the electronic cash ledger on the due date.
+- https://gstcalculator.me/blog/gst-on-rent-who-pays/: GST on rent, with a checker for who pays. Shops and offices: 18%, charged by a registered landlord, or paid by a registered regular-scheme tenant if the landlord is unregistered. Homes: exempt for unregistered tenants, 18% paid by registered tenants.
 
 ## GST 2.0 Key Facts (effective September 22, 2025 — 56th GST Council)
 - Active slabs: 0% (Nil — essentials, fresh food, books, health/life insurance), 5% (packaged food, medicines, textiles), 18% (standard — electronics, most services, vehicles, cement), 40% (luxury/sin — tobacco, aerated drinks, high-end SUVs)

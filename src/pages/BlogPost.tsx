@@ -5,6 +5,7 @@ import { getPost, POSTS, type Block } from "@/lib/blog-posts";
 import { setPageSeo, setArticleSchema, setBreadcrumbListSchema, setFAQPageSchema, clearJsonLdScripts } from "@/lib/seo";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
+import RentGstChecker from "@/components/RentGstChecker";
 
 const renderBlock = (b: Block, i: number) => {
   switch (b.type) {
@@ -267,6 +268,8 @@ const renderBlock = (b: Block, i: number) => {
           </ul>
         </div>
       );
+    case "rentCheck":
+      return <RentGstChecker key={i} />;
     case "faq":
       return (
         <div key={i} className="flex flex-col gap-3">
